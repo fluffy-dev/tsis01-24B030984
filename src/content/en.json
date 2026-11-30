@@ -1,0 +1,153 @@
+{
+  "meta": {
+    "index": {
+      "title": "Rauan Assetov · student at KBTU",
+      "description": "Personal site of Rauan Assetov, a student at Kazakh-British Technical University: education, subjects, projects, plans and contact."
+    },
+    "privacy": {
+      "title": "Privacy · Rauan Assetov",
+      "description": "What data the personal site of Rauan Assetov handles: no cookies, no analytics, only the chosen language in localStorage."
+    },
+    "notfound": {
+      "title": "Page not found · Rauan Assetov",
+      "description": "This page does not exist on the personal site of Rauan Assetov."
+    }
+  },
+  "ui": {
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "navLabel": "Main navigation",
+    "language": "Language",
+    "newTab": "(opens in a new tab)",
+    "loadError": "Could not load the language file. The text stays as it was.",
+    "home": "Back to the main page"
+  },
+  "nav": {
+    "intro": "About",
+    "education": "Education",
+    "subjects": "Subjects",
+    "activities": "Activities",
+    "projects": "Projects",
+    "plans": "Plans",
+    "contact": "Contact",
+    "privacy": "Privacy"
+  },
+  "intro": {
+    "name": "Rauan Assetov",
+    "role": "Student at Kazakh-British Technical University (KBTU)",
+    "summary": "[[FACT:INTRO_SUMMARY]]",
+    "avatarAlt": "Initials: RA"
+  },
+  "education": {
+    "title": "Education",
+    "items": [
+      {
+        "period": "[[FACT:KBTU_YEARS]]",
+        "name": "Kazakh-British Technical University (KBTU)",
+        "detail": "Major: [[FACT:MAJOR]]. Year of study: [[FACT:YEAR]]."
+      },
+      {
+        "period": "[[FACT:SCHOOL_YEARS]]",
+        "name": "[[FACT:SCHOOL_NAME]]",
+        "detail": "School, [[FACT:SCHOOL_CITY]]"
+      }
+    ]
+  },
+  "subjects": {
+    "title": "Completed subjects",
+    "items": [
+      { "name": "[[FACT:SUBJECT_1_NAME]]", "desc": "[[FACT:SUBJECT_1_DESC]]" },
+      { "name": "[[FACT:SUBJECT_2_NAME]]", "desc": "[[FACT:SUBJECT_2_DESC]]" },
+      { "name": "[[FACT:SUBJECT_3_NAME]]", "desc": "[[FACT:SUBJECT_3_DESC]]" },
+      { "name": "[[FACT:SUBJECT_4_NAME]]", "desc": "[[FACT:SUBJECT_4_DESC]]" },
+      { "name": "[[FACT:SUBJECT_5_NAME]]", "desc": "[[FACT:SUBJECT_5_DESC]]" }
+    ]
+  },
+  "activities": {
+    "title": "Interests and activities",
+    "groups": [
+      { "title": "Interests", "items": ["[[FACT:INTERESTS]]"] },
+      { "title": "Achievements", "items": ["[[FACT:ACHIEVEMENT_1]]", "[[FACT:ACHIEVEMENT_2]]"] },
+      { "title": "Extracurricular activities", "items": ["[[FACT:ACTIVITY_1]]", "[[FACT:ACTIVITY_2]]"] }
+    ]
+  },
+  "projects": {
+    "title": "Projects",
+    "intro": "Public repositories on GitHub.",
+    "more": "All repositories on GitHub",
+    "items": [
+      {
+        "name": "aura",
+        "stack": "JavaScript",
+        "desc": "Fast typing practice site.",
+        "url": "https://github.com/fluffy-dev/aura"
+      },
+      {
+        "name": "RaftProject",
+        "stack": "Python",
+        "desc": "Raft consensus design on FastAPI.",
+        "url": "https://github.com/fluffy-dev/RaftProject"
+      },
+      {
+        "name": "UnifiedStudentPortal",
+        "stack": "Java",
+        "desc": "Object-oriented programming course project, 2026.",
+        "url": "https://github.com/fluffy-dev/UnifiedStudentPortal"
+      },
+      {
+        "name": "SoftwareEngineeringAssignment6",
+        "stack": "JavaScript",
+        "desc": "The same lab equipment loan feature built with code (Node.js) and with low-code (Node-RED), compared with one test suite.",
+        "url": "https://github.com/fluffy-dev/SoftwareEngineeringAssignment6"
+      }
+    ]
+  },
+  "plans": {
+    "title": "Plans",
+    "short": "[[FACT:PLANS_SHORT]]",
+    "long": "[[FACT:PLANS_LONG]]"
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": "Write to me with the form. It opens your own mail app with the message ready. This site does not send or store anything.",
+    "emailLabel": "E-mail:",
+    "email": "[[FACT:CONTACT_EMAIL]]",
+    "github": "GitHub: fluffy-dev",
+    "name": "Name",
+    "topic": "Topic",
+    "message": "Message",
+    "send": "Send",
+    "mailFrom": "From",
+    "opened": "Your mail app should open now. If nothing happens, write to the address shown here.",
+    "errors": {
+      "name": "Enter your name, 2 to 80 characters.",
+      "topic": "Enter a topic, 3 to 120 characters.",
+      "message": "Enter a message, 10 to 2000 characters."
+    }
+  },
+  "privacy": {
+    "title": "Privacy",
+    "short": "This site uses no cookies and no analytics and makes no requests to other websites. It only keeps your chosen language in your browser.",
+    "more": "Full privacy statement",
+    "pageTitle": "Privacy statement",
+    "points": [
+      "The site sets no cookies.",
+      "No analytics, counters or trackers are used.",
+      "All files come from this website. Nothing is loaded from other domains; links to GitHub open only when you click them.",
+      "Only your chosen language (kk, ru or en) is saved in your browser's localStorage under the key \"lang\". You can remove it by clearing the site data in your browser.",
+      "The contact form sends nothing to a server. It checks the fields and opens your own mail app with the message ready; you decide whether to send it.",
+      "The site does not publish my grades, phone number, home address or photos.",
+      "The hosting provider (InfinityFree) may keep standard server logs, such as IP addresses, like most web hosts."
+    ]
+  },
+  "footer": {
+    "copy": "© 2026 Rauan Assetov",
+    "privacy": "Privacy",
+    "github": "GitHub"
+  },
+  "notfound": {
+    "title": "Page not found",
+    "text": "There is no page at this address.",
+    "home": "Go to the main page"
+  }
+}

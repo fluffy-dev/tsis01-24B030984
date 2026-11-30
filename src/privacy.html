@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy · Rauan Assetov</title>
+  <meta name="description" content="What data the personal site of Rauan Assetov handles.">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="img/avatar.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body data-page="privacy">
+  <a class="skip" href="#main" data-i18n="ui.skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="index.html" data-i18n="intro.name">Rauan Assetov</a>
+      <div class="langs" role="group" aria-label="Language" data-i18n-aria="ui.language">
+        <button type="button" data-testid="lang-kk" data-lang="kk" lang="kk" aria-pressed="false">KK</button>
+        <button type="button" data-testid="lang-ru" data-lang="ru" lang="ru" aria-pressed="false">RU</button>
+        <button type="button" data-testid="lang-en" data-lang="en" lang="en" aria-pressed="true">EN</button>
+      </div>
+      <button type="button" class="menu-btn" data-testid="menu" aria-expanded="false" aria-controls="site-nav">
+        <span data-i18n="ui.menu">Menu</span>
+      </button>
+      <nav id="site-nav" class="nav" aria-label="Main navigation" data-i18n-aria="ui.navLabel">
+        <ul>
+          <li><a href="index.html#intro" data-i18n="nav.intro">About</a></li>
+          <li><a href="index.html#education" data-i18n="nav.education">Education</a></li>
+          <li><a href="index.html#subjects" data-i18n="nav.subjects">Subjects</a></li>
+          <li><a href="index.html#activities" data-i18n="nav.activities">Activities</a></li>
+          <li><a href="index.html#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="index.html#plans" data-i18n="nav.plans">Plans</a></li>
+          <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+          <li><a href="privacy.html" aria-current="page" data-i18n="nav.privacy">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <noscript><p class="note">This site needs JavaScript to show its text in Kazakh, Russian and English.</p></noscript>
+    <p id="status" class="note" role="status" hidden></p>
+
+    <section data-section="privacy" aria-labelledby="privacy-title">
+      <h1 id="privacy-title" data-i18n="privacy.pageTitle">Privacy statement</h1>
+      <p data-i18n="privacy.short"></p>
+      <ul class="bullets" data-list="privacy.points" data-render="text"></ul>
+      <p><a href="index.html" data-i18n="ui.home">Back to the main page</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      <span data-i18n="footer.copy">© 2026 Rauan Assetov</span>
+      · <a href="https://github.com/fluffy-dev" target="_blank" rel="noopener noreferrer"><span data-i18n="footer.github">GitHub</span> <span class="visually-hidden" data-i18n="ui.newTab">(opens in a new tab)</span></a>
+    </p>
+  </footer>
+</body>
+</html>
