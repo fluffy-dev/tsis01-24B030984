@@ -54,6 +54,7 @@
     try {
       data = await load(l);
     } catch {
+      if (id !== request) return; // an older failed click must not hide a newer success
       showStatus($('#status'), 'ui.loadError', 'Could not load the language file.');
       return;
     }
@@ -225,6 +226,8 @@
 
     form.addEventListener('submit', (e) => {
       e.preventDefault();
+      // no language file loaded: no error texts and no address, so do not build a broken mailto
+      if (!dict) { showStatus($('#contact-status'), 'ui.loadError', 'Could not load the language file.'); return; }
       const invalid = Object.keys(FIELDS).filter((name) => !check(name));
       if (invalid.length) {
         form.elements[invalid[0]].focus();
@@ -245,5 +248,5 @@
   initMenu();
   initHeaderOffset();
   initForm();
-  setLang(pickLang(), new URLSearchParams(location.search).has('lang'));
+  setLang(pickLang(), LANGS.includes(new URLSearchParams(location.search).get('lang')));
 })();
