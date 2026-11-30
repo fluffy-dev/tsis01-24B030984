@@ -173,6 +173,22 @@
     });
   }
 
+  // ---------- sticky header offset ----------
+  // Anchor jumps must stop below the sticky header (html scroll-padding-top in style.css).
+  // Its height depends on width and language (long nav labels wrap), which CSS cannot know,
+  // so it is measured into --header-h. While the mobile menu is open the value is kept:
+  // a nav click closes the menu before the jump, so the jump needs the closed height.
+  function initHeaderOffset() {
+    const header = $('.site-header');
+    const menu = $('[data-testid="menu"]');
+    if (!header || !('ResizeObserver' in window)) return;
+    const menuOpen = () => menu && menu.offsetWidth > 0 && menu.getAttribute('aria-expanded') === 'true';
+    new ResizeObserver(() => {
+      if (menuOpen()) return;
+      document.documentElement.style.setProperty('--header-h', `${header.offsetHeight}px`);
+    }).observe(header);
+  }
+
   // ---------- contact form ----------
 
   function initForm() {
@@ -223,6 +239,7 @@
 
   for (const b of $$('[data-lang]')) b.addEventListener('click', () => setLang(b.dataset.lang));
   initMenu();
+  initHeaderOffset();
   initForm();
   setLang(pickLang(), new URLSearchParams(location.search).has('lang'));
 })();

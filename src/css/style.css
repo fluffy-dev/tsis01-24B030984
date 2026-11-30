@@ -22,11 +22,17 @@
 
   --content: 46rem;
   --radius: 6px;
+  --tap: 2.75rem; /* 44px tap target */
 }
 
 *, *::before, *::after { box-sizing: border-box; }
 
-html { color-scheme: dark; -webkit-text-size-adjust: 100%; }
+/* --header-h is the measured height of the sticky header (app.js); 7rem without JS. */
+html {
+  color-scheme: dark;
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: calc(var(--header-h, 7rem) + var(--s3));
+}
 
 body {
   margin: 0;
@@ -95,11 +101,13 @@ p { margin: 0 0 var(--s3); }
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: var(--s2) var(--s3);
+  gap: var(--s2);
 }
 
+/* flex-basis 0: the row breaks by the name's longest word, not its full width,
+   so on narrow screens the name wraps inside its box instead of pushing the menu down. */
 .brand {
-  margin-right: auto;
+  flex: 1 1 0;
   color: var(--text);
   font: 600 1rem var(--mono);
   text-decoration: none;
@@ -109,8 +117,8 @@ p { margin: 0 0 var(--s3); }
 
 .langs button,
 .menu-btn {
-  min-width: 2.5rem;
-  min-height: 2.25rem;
+  min-width: var(--tap);
+  min-height: var(--tap);
   padding: var(--s1) var(--s2);
   background: transparent;
   color: var(--muted);
@@ -165,7 +173,7 @@ main {
   padding: var(--s5) var(--s3) var(--s6);
 }
 
-main > section { margin-bottom: var(--s6); scroll-margin-top: 7rem; }
+main > section { margin-bottom: var(--s6); }
 
 .note {
   padding: var(--s2) var(--s3);
