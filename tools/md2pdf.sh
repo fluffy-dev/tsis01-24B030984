@@ -23,6 +23,8 @@ HTML="$DIR/.report.html"
   npx -y marked@15.0.12 --gfm -i "$MD"
   printf '</body></html>'
 } > "$HTML"
-"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --disable-gpu --no-first-run --no-default-browser-check --user-data-dir="${TMPDIR:-/tmp}/tsis01-chrome-profile" --no-pdf-header-footer \
+PROFILE=$(mktemp -d)
+# always headless with a throwaway profile: no first-run, default-browser or keychain dialogs
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --disable-gpu --no-first-run --no-default-browser-check --use-mock-keychain --password-store=basic --disable-features=Translate --user-data-dir="$PROFILE" --no-pdf-header-footer \
   --allow-file-access-from-files --print-to-pdf="$OUT" "file://$HTML" 2>/dev/null
-rm -f "$HTML"; echo "wrote $OUT"
+rm -rf "$HTML" "$PROFILE"; echo "wrote $OUT"

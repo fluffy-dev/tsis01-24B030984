@@ -8,7 +8,8 @@ const dir = 'docs/diagrams', out = `${dir}/rendered`;
 mkdirSync(out, { recursive: true });
 const mermaidJs = readFileSync(createRequire(import.meta.url).resolve('mermaid/dist/mermaid.min.js'), 'utf8');
 
-const browser = await chromium.launch();
+// headless only, no keychain or first-run dialogs
+const browser = await chromium.launch({ headless: true, args: ['--no-first-run', '--no-default-browser-check', '--use-mock-keychain', '--password-store=basic', '--disable-features=Translate'] });
 const page = await browser.newPage({ deviceScaleFactor: 2 });
 await page.setContent('<!doctype html><meta charset="utf-8"><body style="margin:0;background:#fff"><div id="d"></div>');
 await page.addScriptTag({ content: mermaidJs });
