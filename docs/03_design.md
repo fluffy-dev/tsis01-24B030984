@@ -56,8 +56,8 @@ Page structure: skip link, `<header>` (name, navigation, language buttons, menu 
 
 1. On load `app.js` picks the language: `?lang=` in the URL, then `localStorage["lang"]`, then `navigator.languages` (first of kk/ru/en), then `en`.
 2. It fetches `content/<lang>.json` (only the active language) and keeps loaded files in memory.
-3. It sets `<html lang>`, `document.title`, the meta description, the text of every `[data-i18n]` element, `aria-label`s from `data-i18n-aria`, renders the lists and sets `aria-pressed` on the active button.
-4. It saves the choice to `localStorage` and updates the URL with `history.replaceState`, so a copied link keeps the language.
+3. It sets `<html lang>`, `document.title`, the meta description, the text of every `[data-i18n]` element, `aria-label`s from `data-i18n-aria`, `alt` texts from `data-i18n-alt`, renders the lists (`data-list` + `data-render`) and sets `aria-pressed` on the active button.
+4. Only an explicit choice (a button click or a valid `?lang=`) is saved to `localStorage` and written to the URL with `history.replaceState`. A language guessed from the browser is used but not saved.
 5. If the fetch fails, the current text stays and a short status message is shown.
 
 Every page uses the same script, so the choice made on the main page is used on the privacy page too.

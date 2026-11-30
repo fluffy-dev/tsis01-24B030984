@@ -22,7 +22,8 @@ sh tools/build-pdf.sh       # builds submission/01_Report.pdf and 03_AI_Evidence
 
 ## Conventions
 
-- Text lives only in `src/content/*.json`. Same keys in all three files. HTML uses `data-i18n="a.b"` (text) and `data-i18n-aria="a.b"` (aria-label).
+- Text lives only in `src/content/*.json`. Same keys in all three files. HTML uses `data-i18n="a.b"` (text), `data-i18n-aria="a.b"` (aria-label) and `data-i18n-alt="a.b"` (alt).
+- Arrays are rendered from `data-list="a.b" data-render="name"`. A new kind of list needs a function `name` in `renderers` in `src/js/app.js`.
 - Lists are rendered with `createElement` + `textContent`. No `innerHTML` with content, no inline scripts or `on*=` attributes (CSP is `script-src 'self'`).
 - Required test hooks must stay: `data-testid="lang-kk|lang-ru|lang-en"`, `data-testid="menu"`, `data-section="intro|education|subjects|activities|projects|plans|contact|privacy"`.
 - Colours and spacing are CSS custom properties in `:root`. System fonts only.
