@@ -26,6 +26,8 @@ npm test             # browser checks in Chromium and WebKit (AC-01..AC-15 and e
 npm run facts        # lists personal-fact placeholders that are still empty
 BASE_URL=https://<site>/ npm test   # same checks against the hosted site
 sh tools/build-pdf.sh                # rebuild submission/01_Report.pdf and 03_AI_Evidence.pdf
+node tools/screens.mjs               # screenshots kk/ru/en, desktop and 375 px -> docs/evidence/screens/
+npm i --no-save pptxgenjs@4 && node tools/build-slides.cjs   # submission/05_presentation.pptx
 ```
 
 Opening `src/index.html` straight from disk does not work: the text is fetched from `content/*.json`, which browsers block on `file://`.

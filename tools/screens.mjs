@@ -14,6 +14,7 @@ for (const [name, viewport] of [['desktop', { width: 1280, height: 800 }], ['mob
     await page.goto(`${base}?lang=${lang}`);
     await page.waitForFunction(l => document.documentElement.lang === l, lang);
     await page.screenshot({ path: `${out}/${name}-${lang}.png`, fullPage: name === 'desktop' });
+    if (name === 'desktop') await page.screenshot({ path: `${out}/${name}-${lang}-top.png` }); // first screen, for slides
   }
   await page.close();
 }

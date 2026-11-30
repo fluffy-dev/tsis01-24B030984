@@ -18,6 +18,7 @@ npm test                    # browser checks in Chromium and WebKit, writes docs
 npm run facts               # list [[FACT:KEY]] placeholders that still need my real data
 node tools/render-diagrams.mjs   # needs `npm i --no-save mermaid@11`
 sh tools/build-pdf.sh       # builds submission/01_Report.pdf and 03_AI_Evidence.pdf
+node tools/build-slides.cjs # builds submission/05_presentation.pptx (needs `npm i --no-save pptxgenjs@4`)
 ```
 
 ## Conventions
