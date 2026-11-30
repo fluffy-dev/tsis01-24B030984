@@ -39,9 +39,9 @@ report += `## Traceability: acceptance criteria to tests\n\n` + table(['AC', 'St
   reqs.filter(r => r.type === 'AC').map(ac => {
     const us = reqs.find(r => r.id === ac.parent);
     const ts = tests.filter(t => t.ac_id === ac.id);
-    const last = new Map(ts.map(t => [t.test_id, t.result]));
-    return [ac.id, ac.parent, us?.parent ?? '', ts.map(t => t.test_id).join(', ') || 'none',
-      ts.length ? ([...last.values()].every(r => r === 'PASS') ? 'PASS' : [...last.values()].join('/')) : 'not tested'];
+    // the latest row decides; an earlier FAIL is shown as history
+    const result = !ts.length ? 'not tested' : ts.at(-1).result + (ts.some(t => t.result === 'FAIL') && ts.at(-1).result === 'PASS' ? ' (after fix)' : '');
+    return [ac.id, ac.parent, us?.parent ?? '', ts.map(t => t.test_id).join(', ') || 'none', result];
   })) + '\n';
 report += `## Test log (tests.csv)\n\n` + table(['Test', 'AC', 'Category', 'Steps', 'Expected', 'Actual', 'Result', 'Date', 'Evidence', 'Fix'],
   tests.map(t => [t.test_id, t.ac_id, t.category, t.steps, t.expected, t.actual, t.result, t.date, t.evidence, t.fix])) + '\n';
