@@ -1,0 +1,15 @@
+{
+  "name": "tsis01-24b030984",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal website of Rauan Assetov (KBTU, Software Engineering TSIS #01)",
+  "type": "module",
+  "scripts": {
+    "start": "node tests/serve.mjs",
+    "test": "node tests/check.mjs",
+    "facts": "node tests/facts.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.63.0"
+  }
+}

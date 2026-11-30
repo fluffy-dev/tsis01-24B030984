@@ -1,0 +1,27 @@
+%% Sequence: visitor opens the site and switches language
+sequenceDiagram
+  actor V as Visitor
+  participant B as Browser
+  participant A as app.js
+  participant S as localStorage
+  participant C as /content/{lang}.json
+
+  V->>B: open index.html (maybe ?lang=xx)
+  B->>A: DOMContentLoaded
+  A->>A: pickLang(): ?lang, then saved, then navigator, then "en"
+  A->>S: getItem("lang")
+  S-->>A: "ru" or null
+  A->>C: fetch ru.json
+  C-->>A: JSON strings
+  A->>B: set html lang, title, meta description
+  A->>B: fill [data-i18n] with textContent, render lists
+  V->>B: click button data-testid="lang-kk"
+  B->>A: click event
+  A->>C: fetch kk.json (cached after first load)
+  C-->>A: JSON strings
+  A->>B: html lang="kk", text, aria-pressed
+  A->>S: setItem("lang", "kk")
+  A->>B: history.replaceState(?lang=kk)
+  alt fetch fails
+    A->>B: keep current text, show status message
+  end

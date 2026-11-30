@@ -1,0 +1,33 @@
+%% Component diagram of the static site
+flowchart LR
+  subgraph Hosting["InfinityFree (Apache, HTTPS)"]
+    ht[".htaccess<br/>HTTPS redirect, headers, 404"]
+    subgraph Pages
+      idx["index.html"]
+      prv["privacy.html"]
+      nf["404.html"]
+    end
+    subgraph Script["js/app.js"]
+      i18n["i18n: pickLang, load, apply"]
+      render["render: lists for subjects,<br/>activities, projects"]
+      menu["mobile menu"]
+      form["contact form validation<br/>+ mailto builder"]
+    end
+    css["css/style.css<br/>custom properties"]
+    content["content/kk.json<br/>content/ru.json<br/>content/en.json"]
+    img["img/avatar.svg"]
+  end
+  ls[("localStorage<br/>key: lang")]
+  mailapp["Visitor mail app"]
+
+  idx --> css
+  idx --> Script
+  prv --> Script
+  nf --> Script
+  idx --> img
+  i18n -->|fetch| content
+  i18n --> ls
+  i18n --> render
+  form -->|uses messages from| i18n
+  form -->|mailto:| mailapp
+  ht -.-> Pages

@@ -53,7 +53,7 @@ The site contains no information or photos about other people. Team projects are
 | False claims | AI writes "won olympiad", "fluent in five languages", "3rd-year" without checking | Every personal fact is entered by me; AI text with claims is checked line by line (see `ai/exchange-01.md`, problems found) |
 | Bias in generated text | AI makes the text sound boastful in English and stiff or wrong in Kazakh; gendered or stereotyped phrasing | I read all three versions; Kazakh text uses neutral literary forms; no superlatives about myself |
 | Account security | Losing the InfinityFree or GitHub account, leaked FTP password in a commit | 2FA on GitHub; unique passwords in a password manager; FTP credentials never stored in the repo; `.gitignore` blocks `.env` and FTP config files |
-| Spam | Public address gets spam | The address is assembled in JavaScript at click time and is a dedicated mailbox I can drop |
+| Spam | Public address gets spam | The address is not in the HTML source (it is loaded from the content file) and it is a dedicated mailbox I can replace |
 
 ## Contact method
 

@@ -1,0 +1,20 @@
+%% Sitemap: one main page with anchors, a privacy page and a 404 page
+flowchart TD
+  home["index.html<br/>main page"]
+  home --> intro["#intro"]
+  home --> edu["#education"]
+  home --> subj["#subjects"]
+  home --> act["#activities"]
+  home --> proj["#projects"]
+  home --> plans["#plans"]
+  home --> contact["#contact"]
+  home --> priv["#privacy (short)"]
+  priv --> privacy["privacy.html<br/>full statement"]
+  privacy --> home
+  nf["404.html"] --> home
+  proj -.->|https, new tab| gh["GitHub repositories"]
+  contact -.->|mailto:| mail["visitor's mail app"]
+  lang{{"lang buttons KK / RU / EN<br/>on every page"}}
+  lang --- home
+  lang --- privacy
+  lang --- nf
