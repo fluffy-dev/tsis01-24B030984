@@ -1,0 +1,20 @@
+# Verification of review findings F-03, F-04, F-05 (exchange 06), 2026-11-30, Chromium headless, local server
+# F-03: 375x667, menu open, focus on last nav link, press Tab. F-04: all content/*.json answered with HTTP 500, then submit a valid and an empty form. F-05: browser locale ru-RU, open ?lang=de, read localStorage and URL.
+
+## Before F-03 fix (commit 89508e4)
+F-03 {"focus":"A aura (opens in a new tab)","top":362,"headerBottom":353,"menu":"true"}
+F-04 valid submit ["mailto:undefined?subject=Hello&body=undefined%3A%20Ab%0D%0A%0D%0AHello%20there%2C%20test"]
+F-04 empty name error text: ""
+F-05 ["ru","?lang=ru"]
+
+## After F-03 fix, before F-04/F-05 fix (commit 60e63e3)
+F-03 {"focus":"A aura (opens in a new tab)","top":362,"headerBottom":61,"menu":"false"}
+F-04 valid submit ["mailto:undefined?subject=Hello&body=undefined%3A%20Ab%0D%0A%0D%0AHello%20there%2C%20test"]
+F-04 empty name error text: ""
+F-05 ["ru","?lang=ru"]
+
+## After all three fixes (commit 76e81a0)
+F-03 {"focus":"A aura (opens in a new tab)","top":362,"headerBottom":61,"menu":"false"}
+F-04 valid submit []
+F-04 empty name error text: ""
+F-05 [null,"?lang=de"]
