@@ -1,0 +1,16 @@
+# Lighthouse 12.8.2, 2026-11-30T12:46:20.033Z, form factor: mobile, URL: /?lang=kk (local server, before facts were filled)
+performance     90
+accessibility   100
+best-practices  100
+seo             100
+first-contentful-paint    0.8 s
+largest-contentful-paint  1.3 s
+total-blocking-time       0 ms
+cumulative-layout-shift   0
+total-byte-weight         Total size was 32 KiB
+color-contrast            pass
+html-has-lang             pass
+meta-viewport             pass
+image-alt                 pass
+link-name                 pass
+label                     pass

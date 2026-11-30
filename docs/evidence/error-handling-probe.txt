@@ -1,0 +1,4 @@
+# 2026-11-30, Chromium headless, local server. Clicked KK while content/kk.json was answered with HTTP 500 (page.route), then removed the route and clicked KK again.
+# Line 1: state after the failed load (lang, status message, a heading, active button), number of JS errors. Line 2: state after the retry.
+{"lang":"en","status":"Could not load the language file. The text stays as it was.","h2":"Education","pressed":"true"} errors: 0
+recovered [ 'kk', true ]
