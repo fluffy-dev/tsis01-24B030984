@@ -15,7 +15,7 @@ Instructions for AI coding agents (Claude Code) and for me when working on this 
 npm ci                      # dev tools only (playwright-core), the site has no dependencies
 npm start                   # serve src/ on http://127.0.0.1:8080/
 npm test                    # browser checks in Chromium and WebKit, writes docs/evidence/check-*.txt
-npm run facts               # list [[FACT:KEY]] placeholders that still need my real data
+npm run facts               # list [[FACT:...]] placeholders that still need my real data
 node tools/render-diagrams.mjs   # needs `npm i --no-save mermaid@11`
 sh tools/build-pdf.sh       # builds submission/01_Report.pdf and 03_AI_Evidence.pdf
 node tools/build-slides.cjs # builds submission/05_presentation.pptx (needs `npm i --no-save pptxgenjs@4`)
@@ -29,7 +29,7 @@ node tools/build-slides.cjs # builds submission/05_presentation.pptx (needs `npm
 - Required test hooks must stay: `data-testid="lang-kk|lang-ru|lang-en"`, `data-testid="menu"`, `data-section="intro|education|subjects|activities|projects|plans|contact|privacy"`.
 - Colours and spacing are CSS custom properties in `:root`. System fonts only.
 - Every `<img>` has `alt`. Every link is relative or `https://`. External links: `target="_blank" rel="noopener noreferrer"`.
-- Personal facts are never invented by an agent. Unknown facts are written as `[[FACT:KEY]]` and filled by me.
+- Personal facts are never invented by an agent. Unknown facts are written as `[[FACT:...]]` and filled by me.
 - Never commit secrets, FTP or hosting credentials, `.env`, phone numbers, home address, grades or documents.
 - Commit messages: short imperative summary of one logical change.
 - Saved AI exchanges in `ai/` are verbatim. Local absolute paths are replaced by repo-relative paths.
