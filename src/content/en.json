@@ -6,7 +6,7 @@
     },
     "privacy": {
       "title": "Privacy · Rauan Assetov",
-      "description": "What data the personal site of Rauan Assetov handles: no cookies, no analytics, only the chosen language in localStorage."
+      "description": "What data the personal site of Rauan Assetov handles: no own cookies, no analytics, only the chosen language in localStorage."
     },
     "notfound": {
       "title": "Page not found · Rauan Assetov",
@@ -128,11 +128,11 @@
   },
   "privacy": {
     "title": "Privacy",
-    "short": "This site uses no cookies and no analytics and makes no requests to other websites. It only keeps your chosen language in your browser.",
+    "short": "My site sets no cookies of its own, uses no analytics and makes no requests to other websites. It only keeps your chosen language in your browser.",
     "more": "Full privacy statement",
     "pageTitle": "Privacy statement",
     "points": [
-      "The site sets no cookies.",
+      "My site sets no cookies of its own. The hosting provider (InfinityFree) may set a technical cookie (__test) for its bot protection; I do not use it.",
       "No analytics, counters or trackers are used.",
       "All files come from this website. Nothing is loaded from other domains; links to GitHub open only when you click them.",
       "Only your chosen language (kk, ru or en) is saved in your browser's localStorage under the key \"lang\". You can remove it by clearing the site data in your browser.",

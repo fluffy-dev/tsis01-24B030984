@@ -16,7 +16,7 @@ FR-14,FR,,A custom 404 page with the language buttons links back to the main pag
 NFR-01,NFR,,Responsiveness: layout works from 320 px to 1920 px; at 375 px there is no horizontal scrolling,high,1
 NFR-02,NFR,,"Accessibility: landmarks, one h1, alt text on every image, labelled form fields, visible focus, skip link, text contrast at least 4.5:1, aria-pressed on the active language; Lighthouse accessibility score at least 90",high,2
 NFR-03,NFR,,Usability: the language can be changed with one click from any page and every block is one click away from the navigation,medium,1
-NFR-04,NFR,,"Privacy: only my name, university data and public profile links are published; no cookies, analytics or requests to third-party domains",high,1
+NFR-04,NFR,,"Privacy: only my name, university data and public profile links are published; the site sets no cookies of its own (the hosting bot-protection cookie is disclosed), no analytics, no requests to third-party domains",high,1
 NFR-05,NFR,,"Security: HTTP redirects to HTTPS, .htaccess sends CSP, nosniff, Referrer-Policy and frame headers, no inline scripts, JSON text is inserted with textContent, no secrets in the repository",high,2
 NFR-06,NFR,,Performance: the main page with all its files weighs less than 200 KB and uses no web fonts or third-party libraries,medium,2
 NFR-07,NFR,,"Maintainability: text is edited only in the JSON files, an automated test checks that the three files have the same keys, colours and spacing are CSS custom properties",medium,1
