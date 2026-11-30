@@ -210,7 +210,8 @@
         form.elements[invalid[0]].focus();
         return;
       }
-      const body = `${get('contact.mailFrom')}: ${value('name')}\r\n\r\n${value('message')}`;
+      // RFC 6068: line breaks in a mailto body are CRLF
+      const body = `${get('contact.mailFrom')}: ${value('name')}\r\n\r\n${value('message').replace(/\r?\n/g, '\r\n')}`;
       const href = `mailto:${get('contact.email')}`
         + `?subject=${encodeURIComponent(value('topic'))}&body=${encodeURIComponent(body)}`;
       showStatus($('#contact-status'), 'contact.opened');
