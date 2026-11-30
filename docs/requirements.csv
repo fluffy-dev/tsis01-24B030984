@@ -1,1 +1,46 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,"The main page has blocks marked data-section intro, education, subjects, activities, projects, plans, contact and privacy, each reachable from the navigation",high,1
+FR-02,FR,,A separate privacy page shows the full privacy statement and links back to the main page,high,1
+FR-03,FR,,"Every page (main, privacy, 404) has language buttons data-testid lang-kk, lang-ru and lang-en",high,1
+FR-04,FR,,"Choosing a language changes all visible text, <html lang>, <title> and the meta description without a page reload",high,1
+FR-05,FR,,"The start language is taken from ?lang=, then localStorage, then the browser language, then en, and it is kept across pages and reloads",high,1
+FR-06,FR,,All visible text comes from one JSON file per language (kk.json ru.json en.json) with the same keys,high,1
+FR-07,FR,,"The education block names KBTU, my major and my previous high school",high,1
+FR-08,FR,,The subjects block lists completed subjects with a short accurate description each,high,1
+FR-09,FR,,"The activities block shows hobbies, achievements and extracurricular activities",high,1
+FR-10,FR,,"The projects block shows project cards; external links use https, open in a new tab and carry rel=noopener noreferrer",high,1
+FR-11,FR,,The plans block describes my study and career plans,high,1
+FR-12,FR,,"The contact form (name, topic, message) is validated in the current language and then opens a prepared mailto: link; nothing is sent to a server",high,2
+FR-13,FR,,"On narrow screens a menu button data-testid=menu opens and closes the navigation, updates aria-expanded and closes after a link or Esc",high,1
+FR-14,FR,,A custom 404 page with the language buttons links back to the main page,low,2
+NFR-01,NFR,,Responsiveness: layout works from 320 px to 1920 px; at 375 px there is no horizontal scrolling,high,1
+NFR-02,NFR,,"Accessibility: landmarks, one h1, alt text on every image, labelled form fields, visible focus, skip link, text contrast at least 4.5:1, aria-pressed on the active language; Lighthouse accessibility score at least 90",high,2
+NFR-03,NFR,,Usability: the language can be changed with one click from any page and every block is one click away from the navigation,medium,1
+NFR-04,NFR,,"Privacy: only my name, university data and public profile links are published; no cookies, analytics or requests to third-party domains",high,1
+NFR-05,NFR,,"Security: HTTP redirects to HTTPS, .htaccess sends CSP, nosniff, Referrer-Policy and frame headers, no inline scripts, JSON text is inserted with textContent, no secrets in the repository",high,2
+NFR-06,NFR,,Performance: the main page with all its files weighs less than 200 KB and uses no web fonts or third-party libraries,medium,2
+NFR-07,NFR,,"Maintainability: text is edited only in the JSON files, an automated test checks that the three files have the same keys, colours and spacing are CSS custom properties",medium,1
+NFR-08,NFR,,Compatibility: the site works in a Chromium-based browser and in WebKit (Safari engine) at desktop and mobile widths,medium,2
+US-01,US,FR-01,As a recruiter I want a short introduction at the top so that I understand who Rauan is within seconds,high,1
+AC-01,AC,US-01,"Given a 1280x800 or 375x667 screen, When the main page loads, Then the intro block with my name in the h1 is visible without scrolling",high,1
+US-02,US,FR-04,As a Kazakh-speaking visitor I want to switch the site to Kazakh so that I can read it in my language,high,1
+AC-02,AC,US-02,"Given the main page in English, When I click KK, Then <html lang> is kk, the title is Kazakh and every translated element shows text from kk.json",high,1
+AC-03,AC,US-02,"Given I switched to Kazakh, When I look at the language buttons, Then only KK has aria-pressed=true",medium,1
+US-03,US,FR-05,As a visitor I want my language choice to stay so that I do not pick it again on every page,high,1
+AC-04,AC,US-03,"Given I chose RU on the main page, When I open the privacy page or reload, Then it opens in Russian with <html lang=ru>",high,1
+AC-05,AC,US-03,"Given I saved RU before, When I open a link with ?lang=en, Then the page opens in English",medium,1
+US-04,US,FR-13,As a mobile visitor I want a compact menu so that I can move between blocks on a small screen,high,1
+AC-06,AC,US-04,"Given a 375 px wide screen, When the page loads in any language, Then there is no horizontal scrolling and the menu button is visible",high,1
+AC-07,AC,US-04,"Given the menu is open, When I tap a link or press Esc, Then the menu closes and aria-expanded is false",medium,1
+US-05,US,FR-07,As the instructor I want to see education and completed subjects so that I can check the required content,high,1
+AC-08,AC,US-05,"Given the education block, When I read it, Then it names KBTU, my major and my previous high school and shows no grades or documents",high,1
+AC-09,AC,US-05,"Given the subjects block, When I read it in any language, Then every subject has a name and a description in that language",high,1
+US-06,US,FR-10,As a visitor I want to open Rauan's projects safely so that I can look at his work,medium,1
+AC-10,AC,US-06,"Given the projects block, When I check the external links, Then each uses https and has target=_blank and rel=noopener noreferrer",medium,1
+AC-11,AC,US-06,"Given the whole site, When a link check runs, Then no internal link, image, script or JSON file returns an error",high,1
+US-07,US,FR-12,As a visitor I want to write to Rauan from the site so that I do not have to copy details by hand,high,2
+AC-12,AC,US-07,"Given an empty or too short field, When I press Send, Then no mail link opens and an error in the current language is shown next to that field",high,2
+AC-13,AC,US-07,"Given all fields are valid, When I press Send, Then a mailto: link with the encoded subject and body is opened",high,2
+US-08,US,FR-02,As a privacy-conscious visitor I want to know what data the site handles so that I can trust it,medium,2
+AC-14,AC,US-08,"Given any page, When I follow the privacy link, Then the privacy statement is shown in the current language",medium,1
+AC-15,AC,US-08,"Given I load the main page, When I watch the network requests, Then none go to a third-party domain",medium,2
