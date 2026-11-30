@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rauan Assetov · student at KBTU</title>
+  <meta name="description" content="Personal site of Rauan Assetov, a student at Kazakh-British Technical University.">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="img/avatar.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body data-page="index">
+  <a class="skip" href="#main" data-i18n="ui.skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="#intro" data-i18n="intro.name">Rauan Assetov</a>
+      <div class="langs" role="group" aria-label="Language" data-i18n-aria="ui.language">
+        <button type="button" data-testid="lang-kk" data-lang="kk" lang="kk" aria-pressed="false">KK</button>
+        <button type="button" data-testid="lang-ru" data-lang="ru" lang="ru" aria-pressed="false">RU</button>
+        <button type="button" data-testid="lang-en" data-lang="en" lang="en" aria-pressed="true">EN</button>
+      </div>
+      <button type="button" class="menu-btn" data-testid="menu" aria-expanded="false" aria-controls="site-nav">
+        <span data-i18n="ui.menu">Menu</span>
+      </button>
+      <nav id="site-nav" class="nav" aria-label="Main navigation" data-i18n-aria="ui.navLabel">
+        <ul>
+          <li><a href="#intro" data-i18n="nav.intro">About</a></li>
+          <li><a href="#education" data-i18n="nav.education">Education</a></li>
+          <li><a href="#subjects" data-i18n="nav.subjects">Subjects</a></li>
+          <li><a href="#activities" data-i18n="nav.activities">Activities</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#plans" data-i18n="nav.plans">Plans</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+          <li><a href="#privacy" data-i18n="nav.privacy">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <noscript><p class="note">This site needs JavaScript to show its text in Kazakh, Russian and English.</p></noscript>
+    <p id="status" class="note" role="status" hidden></p>
+
+    <section id="intro" data-section="intro" class="intro" aria-labelledby="intro-title">
+      <img src="img/avatar.svg" alt="Initials: RA" data-i18n-alt="intro.avatarAlt" width="88" height="88">
+      <div>
+        <h1 id="intro-title" data-i18n="intro.name">Rauan Assetov</h1>
+        <p class="role" data-i18n="intro.role">Student at Kazakh-British Technical University (KBTU)</p>
+        <p data-i18n="intro.summary"></p>
+      </div>
+    </section>
+
+    <section id="education" data-section="education" aria-labelledby="education-title">
+      <h2 id="education-title" data-i18n="education.title">Education</h2>
+      <ol class="timeline" data-list="education.items" data-render="timeline"></ol>
+    </section>
+
+    <section id="subjects" data-section="subjects" aria-labelledby="subjects-title">
+      <h2 id="subjects-title" data-i18n="subjects.title">Completed subjects</h2>
+      <ul class="plain-list" data-list="subjects.items" data-render="subject"></ul>
+    </section>
+
+    <section id="activities" data-section="activities" aria-labelledby="activities-title">
+      <h2 id="activities-title" data-i18n="activities.title">Interests and activities</h2>
+      <ul class="groups" data-list="activities.groups" data-render="group"></ul>
+    </section>
+
+    <section id="projects" data-section="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title" data-i18n="projects.title">Projects</h2>
+      <p data-i18n="projects.intro"></p>
+      <ul class="cards" data-list="projects.items" data-render="project"></ul>
+      <p>
+        <a href="https://github.com/fluffy-dev" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.more">All repositories on GitHub</span> <span class="visually-hidden" data-i18n="ui.newTab">(opens in a new tab)</span></a>
+      </p>
+    </section>
+
+    <section id="plans" data-section="plans" aria-labelledby="plans-title">
+      <h2 id="plans-title" data-i18n="plans.title">Plans</h2>
+      <p data-i18n="plans.short"></p>
+      <p data-i18n="plans.long"></p>
+    </section>
+
+    <section id="contact" data-section="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title" data-i18n="contact.title">Contact</h2>
+      <div class="contact">
+        <div class="contact-info">
+          <p data-i18n="contact.intro"></p>
+          <p><span class="label" data-i18n="contact.emailLabel">E-mail:</span> <a id="contact-email" data-i18n="contact.email"></a></p>
+          <p>
+            <a href="https://github.com/fluffy-dev" target="_blank" rel="noopener noreferrer"><span data-i18n="contact.github">GitHub: fluffy-dev</span> <span class="visually-hidden" data-i18n="ui.newTab">(opens in a new tab)</span></a>
+          </p>
+        </div>
+
+        <form id="contact-form" class="form" novalidate>
+          <div class="field">
+            <label for="f-name" data-i18n="contact.name">Name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" aria-describedby="f-name-error">
+            <p id="f-name-error" class="error" hidden></p>
+          </div>
+          <div class="field">
+            <label for="f-topic" data-i18n="contact.topic">Topic</label>
+            <input id="f-topic" name="topic" type="text" autocomplete="off" aria-describedby="f-topic-error">
+            <p id="f-topic-error" class="error" hidden></p>
+          </div>
+          <div class="field">
+            <label for="f-message" data-i18n="contact.message">Message</label>
+            <textarea id="f-message" name="message" rows="6" aria-describedby="f-message-error"></textarea>
+            <p id="f-message-error" class="error" hidden></p>
+          </div>
+          <button type="submit" class="btn" data-i18n="contact.send">Send</button>
+          <p id="contact-status" class="note" role="status" hidden></p>
+        </form>
+      </div>
+    </section>
+
+    <section id="privacy" data-section="privacy" aria-labelledby="privacy-title">
+      <h2 id="privacy-title" data-i18n="privacy.title">Privacy</h2>
+      <p data-i18n="privacy.short"></p>
+      <p><a href="privacy.html" data-i18n="privacy.more">Full privacy statement</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      <span data-i18n="footer.copy">© 2026 Rauan Assetov</span>
+      · <a href="privacy.html" data-i18n="footer.privacy">Privacy</a>
+      · <a href="https://github.com/fluffy-dev" target="_blank" rel="noopener noreferrer"><span data-i18n="footer.github">GitHub</span> <span class="visually-hidden" data-i18n="ui.newTab">(opens in a new tab)</span></a>
+    </p>
+  </footer>
+</body>
+</html>
