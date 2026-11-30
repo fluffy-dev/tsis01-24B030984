@@ -1,17 +1,23 @@
 {
-  "student_id": "",
-  "full_name": "",
+  "student_id": "24B030984",
+  "full_name": "Rauan Assetov",
   "group": "",
   "site_url": "https://",
-  "repo_url": "https://github.com/",
+  "repo_url": "https://github.com/fluffy-dev/tsis01-24B030984",
   "release_tag": "v1.0",
-  "vibe_platform": "",
-  "vibe_project_url": "",
+  "vibe_platform": "Claude Code (CLI)",
+  "vibe_project_url": "https://github.com/fluffy-dev/tsis01-24B030984",
   "languages": [
     "kk",
     "ru",
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "The contact form opens the visitor's own mail app (mailto:); visitors without a mail app have to copy the shown address. The free InfinityFree plan has no mail().",
+    "Very long messages in Cyrillic can exceed the URL length some mail apps accept.",
+    "Text is loaded with JavaScript; without JavaScript only short English labels and a notice are shown.",
+    "InfinityFree may show its JavaScript bot check and set a technical __test cookie on the first visit; the site itself sets no cookies.",
+    "The site must be served from the root of htdocs (root-relative paths in 404.html and the language loader)."
+  ]
 }
