@@ -1,6 +1,6 @@
-# npm test: webkit 26.6, http://127.0.0.1:51317/, 2026-11-30T12:33:04.746Z
-PASS webkit AC-01 intro with name in h1 visible without scrolling at 1280x800 [h1 at y=127..175]
-PASS webkit AC-01 intro with name in h1 visible without scrolling at 375x667 [h1 at y=205..240]
+# npm test: webkit 26.6, http://127.0.0.1:52827/, 2026-11-30T12:43:38.760Z
+PASS webkit AC-01 intro with name in h1 visible without scrolling at 1280x800 [h1 at y=135..183]
+PASS webkit AC-01 intro with name in h1 visible without scrolling at 375x667 [h1 at y=213..248]
 PASS webkit AC-02 kk switch from en: html lang, title and every translated element from kk.json [41 elements, no reload]
 PASS webkit X-FR-04 ru switch from en: html lang, title and every translated element from ru.json [41 elements, no reload]
 PASS webkit X-FR-04 en switch from kk: html lang, title and every translated element from en.json [41 elements, no reload]
@@ -27,7 +27,7 @@ PASS webkit AC-13 valid form in ru: mailto: link with encoded subject and body [
 PASS webkit AC-14 privacy link from index after choosing RU shows the statement in Russian [7 points in ru]
 PASS webkit AC-14 privacy link from privacy after choosing RU shows the statement in Russian [7 points in ru]
 PASS webkit AC-14 privacy link from notfound after choosing RU shows the statement in Russian [7 points in ru]
-PASS webkit AC-15 main page, language switches and other pages make no third-party requests [15 requests, all to http://127.0.0.1:51317]
+PASS webkit AC-15 main page, language switches and other pages make no third-party requests [15 requests, all to http://127.0.0.1:52827]
 PASS webkit X-guide index: lang-kk/ru/en buttons change html lang [kk, ru, en]
 PASS webkit X-guide index: meta charset utf-8, viewport meta, non-empty title, one h1 [title "Rauan Assetov · student at KBTU"]
 PASS webkit X-guide index: every img has alt [1 img]
@@ -47,7 +47,7 @@ PASS webkit X-guide index: all 8 data-section blocks present [intro, education, 
 PASS webkit X-FR-05 browser language ru-RU opens Russian and is not saved [ru, nothing saved]
 PASS webkit X-FR-05 unsupported browser language de-DE falls back to English [en]
 PASS webkit X-FR-14 unknown URL returns status 404 with the 404 page and its files [status 404, styled, link home]
-PASS webkit X-NFR-06 main page with all its files (3 languages) is under 200 KB [42.8 KB in 7 responses]
+PASS webkit X-NFR-06 main page with all its files (3 languages) is under 200 KB [44.1 KB in 7 responses]
 PASS webkit X-NFR-07 kk.json, ru.json and en.json have exactly the same keys [105 keys each]
 PASS webkit X-NFR-07 every data-i18n / data-list key in the HTML and app.js exists in all JSON files [63 keys]
 PASS webkit X-no "http://" in src/ files (except the SVG xmlns namespace) [10 files scanned]
