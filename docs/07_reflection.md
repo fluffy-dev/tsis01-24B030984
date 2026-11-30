@@ -1,10 +1,31 @@
 # Reflection (400-600 words)
 
+Written on 2026-11-30, before the upload to InfinityFree. I will update the launch part after the site is live.
+
 ## From first prompt to launch
+
+I did not start with code. My first prompt to Claude asked only for a requirements baseline, and I gave it the hosting limits, the required test hooks and my own idea of a single dark page with JSON files for the three languages. The draft was useful but too big. It also put a fact about me into an acceptance criterion that I never gave it. I cut the copy button and the duplicate English text, lowered targets I could not measure, and rewrote every criterion so a script could check it. This took longer than I expected, but later every test had a clear target.
+
+The first implementation prompt pointed the agent at the committed requirements and design instead of describing the site again. The first version worked on the first open and already had the CSP-friendly structure I asked for: no inline scripts, text set through `textContent`. Still, it saved a language guessed from the browser as if the visitor had chosen it, and the footer link went to the wrong place. Both were small, but neither would have been caught by "it looks fine".
+
+The biggest change between the first output and now is in testing. The suite the agent wrote passed at once, which made me suspicious, so I probed the page myself. At 320 px the header broke, and on a desktop in Russian the sticky header covered section headings after a jump. The suite did not test either case. After the fixes I asked for a refactoring that also added a regression check for the header problem. The run time went from 100 seconds to 19.
 
 ## What I verified
 
+- `npm test` myself after every change: 54/54 checks in Chromium and WebKit.
+- Lighthouse on mobile: accessibility 100, performance 90.
+- Every finding of the agentic review against the code, with a browser probe where it was about behaviour. Two findings reproduced exactly, one only partly, and one I rejected because it would break another WCAG rule.
+- All three JSON files have the same keys, and I read the Kazakh and Russian texts myself.
+- Nothing in `src/` loads from another domain, and no `http://` URL is left.
+
 ## Remaining limitations
+
+- The site is not uploaded yet. HTTPS, the `.htaccess` headers, the InfinityFree bot-check cookie and the hosted file paths are still unverified.
+- My personal details (major, school, subjects, activities, plans, contact address) are still placeholders. AC-08 and AC-09 must be re-run with the real text.
+- The manual test with a classmate has not happened.
+- The contact form depends on the visitor having a mail app, and very long Cyrillic messages can be too long for some mail apps.
+- Without JavaScript the page shows only short English labels.
 
 ## Next improvement
 
+After launch I want to run `npm test` against the live URL with `BASE_URL`, because the hosting layer is the part I trust least. Then I would generate the HTML for each language at build time from the same JSON files. The site would work without JavaScript and search engines would see all three languages, while I would keep one source of text and the same tests.
