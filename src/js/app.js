@@ -168,6 +168,10 @@
     };
     button.addEventListener('click', () => setOpen(!isOpen()));
     nav.addEventListener('click', (e) => { if (e.target.closest('a')) setOpen(false); });
+    // close when keyboard focus leaves header (open menu would cover the next focused element)
+    nav.closest('header').addEventListener('focusout', (e) => {
+      if (isOpen() && !e.currentTarget.contains(e.relatedTarget)) setOpen(false);
+    });
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && isOpen()) { setOpen(false); button.focus(); }
     });
