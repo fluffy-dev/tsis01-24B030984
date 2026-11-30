@@ -9,7 +9,7 @@ const server = process.argv[3] ? null : await serve();
 const base = process.argv[3] || `http://127.0.0.1:${server.address().port}/`;
 const browser = await chromium.launch({ headless: true, args: ['--no-first-run', '--no-default-browser-check', '--use-mock-keychain', '--password-store=basic', '--disable-features=Translate'] });
 for (const [name, viewport] of [['desktop', { width: 1280, height: 800 }], ['mobile', { width: 375, height: 740 }]]) {
-  const page = await browser.newPage({ viewport, deviceScaleFactor: name === 'mobile' ? 2 : 1 });
+  const page = await browser.newPage({ viewport, deviceScaleFactor: name === 'mobile' ? 2 : 1, reducedMotion: 'reduce' });
   for (const lang of ['kk', 'ru', 'en']) {
     await page.goto(`${base}?lang=${lang}`);
     await page.waitForFunction(l => document.documentElement.lang === l, lang);

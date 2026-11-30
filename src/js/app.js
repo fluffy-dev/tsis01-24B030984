@@ -47,7 +47,8 @@
     return cache[l];
   }
 
-  async function setLang(l) {
+  // remember=false for a language guessed from the browser: a guess must not stick
+  async function setLang(l, remember = true) {
     const id = ++request;
     let data;
     try {
@@ -60,6 +61,7 @@
     dict = data;
     lang = l;
     apply();
+    if (!remember) return;
     save(l);
     const url = new URL(location.href);
     url.searchParams.set('lang', l);
@@ -221,5 +223,5 @@
   for (const b of $$('[data-lang]')) b.addEventListener('click', () => setLang(b.dataset.lang));
   initMenu();
   initForm();
-  setLang(pickLang());
+  setLang(pickLang(), new URLSearchParams(location.search).has('lang'));
 })();
