@@ -116,6 +116,7 @@
     "name": "Name",
     "topic": "Topic",
     "message": "Message",
+    "required": "All fields are required.",
     "send": "Send",
     "mailFrom": "From",
     "opened": "Your mail app should open now. If nothing happens, write to the address shown here.",

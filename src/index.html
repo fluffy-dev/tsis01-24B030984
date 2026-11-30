@@ -94,19 +94,20 @@
         </div>
 
         <form id="contact-form" class="form" novalidate>
+          <p class="note" data-i18n="contact.required">All fields are required.</p>
           <div class="field">
             <label for="f-name" data-i18n="contact.name">Name</label>
-            <input id="f-name" name="name" type="text" autocomplete="name" aria-describedby="f-name-error">
+            <input id="f-name" aria-required="true" name="name" type="text" autocomplete="name" aria-describedby="f-name-error">
             <p id="f-name-error" class="error" hidden></p>
           </div>
           <div class="field">
             <label for="f-topic" data-i18n="contact.topic">Topic</label>
-            <input id="f-topic" name="topic" type="text" autocomplete="off" aria-describedby="f-topic-error">
+            <input id="f-topic" aria-required="true" name="topic" type="text" autocomplete="off" aria-describedby="f-topic-error">
             <p id="f-topic-error" class="error" hidden></p>
           </div>
           <div class="field">
             <label for="f-message" data-i18n="contact.message">Message</label>
-            <textarea id="f-message" name="message" rows="6" aria-describedby="f-message-error"></textarea>
+            <textarea id="f-message" aria-required="true" name="message" rows="6" aria-describedby="f-message-error"></textarea>
             <p id="f-message-error" class="error" hidden></p>
           </div>
           <button type="submit" class="btn" data-i18n="contact.send">Send</button>
