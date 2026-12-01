@@ -1,6 +1,6 @@
 # Reflection (400-600 words)
 
-Written on 2026-11-30, before the upload to InfinityFree. I will update the launch part after the site is live.
+Written on 2026-11-30 and updated on 2026-12-01, after the site went live at https://rauan-assetov-kbtu.xo.je/.
 
 ## From first prompt to launch
 
@@ -17,10 +17,11 @@ The biggest change between the first output and now is in testing. The suite the
 - Every finding of the agentic review against the code, with a browser probe where it was about behaviour. Two findings reproduced exactly, one only partly, and one I rejected because it would break another WCAG rule.
 - All three JSON files have the same keys, and I read the Kazakh and Russian texts myself.
 - Nothing in `src/` loads from another domain, and no `http://` URL is left.
+- On the live site: HTTPS redirect, valid certificate, all five security headers and correct Kazakh letters.
 
 ## Remaining limitations
 
-- The site is not uploaded yet. HTTPS, the `.htaccess` headers, the InfinityFree bot-check cookie and the hosted file paths are still unverified.
+- The host puts its own JavaScript bot check with a `__test` cookie and `?i=1` in front of the site. Clients without JavaScript get an empty reply; my first live test run crashed on it, so the suite now reads files through a browser.
 - My personal details were filled in on 2026-12-01 and AC-08 and AC-09 were re-run with the real text. The subject descriptions still need a final read against the course syllabi.
 - The manual test with a classmate has not happened.
 - The contact form depends on the visitor having a mail app, and very long Cyrillic messages can be too long for some mail apps.
@@ -28,4 +29,4 @@ The biggest change between the first output and now is in testing. The suite the
 
 ## Next improvement
 
-After launch I want to run `npm test` against the live URL with `BASE_URL`, because the hosting layer is the part I trust least. Then I would generate the HTML for each language at build time from the same JSON files. The site would work without JavaScript and search engines would see all three languages, while I would keep one source of text and the same tests.
+The same 54 checks now pass on the live site in Chromium and WebKit, so the next step is outside the code: a test with a classmate on a real phone. Then I would generate the HTML for each language at build time from the same JSON files. The site would work without JavaScript and search engines would see all three languages, while I would keep one source of text and the same tests.

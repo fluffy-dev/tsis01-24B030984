@@ -2,7 +2,7 @@
   "student_id": "24B030984",
   "full_name": "Rauan Assetov",
   "group": "Software Engineering, Thursday 16:00–19:00",
-  "site_url": "https://",
+  "site_url": "https://rauan-assetov-kbtu.xo.je/",
   "repo_url": "https://github.com/fluffy-dev/tsis01-24B030984",
   "release_tag": "v1.0",
   "vibe_platform": "Claude Code (CLI)",
@@ -17,7 +17,8 @@
     "The contact form opens the visitor's own mail app (mailto:); visitors without a mail app have to copy the shown address. The free InfinityFree plan has no mail().",
     "Very long messages in Cyrillic can exceed the URL length some mail apps accept.",
     "Text is loaded with JavaScript; without JavaScript only short English labels and a notice are shown.",
-    "InfinityFree may show its JavaScript bot check and set a technical __test cookie on the first visit; the site itself sets no cookies.",
-    "The site must be served from the root of htdocs (root-relative paths in 404.html and the language loader)."
+    "The site must be served from the root of htdocs (root-relative paths in 404.html and the language loader).",
+    "InfinityFree bot protection: the first visit runs a JavaScript check that sets a __test cookie (6 h) and adds ?i=1 to the URL; clients without JavaScript (curl, simple link checkers) get an empty reply. The site itself sets no cookies.",
+    "A new InfinityFree domain can take up to 72 hours to resolve worldwide."
   ]
 }

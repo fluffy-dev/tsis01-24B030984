@@ -1,9 +1,10 @@
-URL: https://
+URL: https://rauan-assetov-kbtu.xo.je/
 Commit: v1.0
 Test credentials: not required (the site has no login)
 Known limitations:
 - The contact form opens the visitor's own mail app (mailto:); there is no server-side mail on the free InfinityFree plan.
 - Very long Cyrillic messages can exceed the URL length some mail apps accept.
 - Text is loaded with JavaScript; without it only short English labels and a notice are shown.
-- InfinityFree may show its bot check and set a technical __test cookie on the first visit; the site itself sets no cookies.
+- InfinityFree bot protection: the first visit runs a JavaScript check that sets a __test cookie and adds ?i=1 to the URL; curl and other clients without JavaScript get an empty reply. The site itself sets no cookies.
+- A new InfinityFree domain can take up to 72 hours to resolve worldwide.
 - The site must be served from the root of htdocs.

@@ -29,6 +29,7 @@ s.addText('RA', { x: 0.8, y: 2.2, w: 1.5, h: 1.5, align: 'center', fontFace: MON
 s.addText('Personal website in three languages', { x: 2.7, y: 2.1, w: 10, h: 0.9, fontFace: SANS, fontSize: 36, bold: true, color: TEXT });
 s.addText('TSIS #01 · Software Engineering · KBTU', { x: 2.7, y: 3.0, w: 10, h: 0.5, fontFace: MONO, fontSize: 16, color: ACC });
 s.addText('Rauan Assetov · 24B030984', { x: 2.7, y: 3.5, w: 10, h: 0.5, fontFace: SANS, fontSize: 18, color: MUTED });
+s.addText('https://rauan-assetov-kbtu.xo.je', { x: 2.7, y: 4.0, w: 10, h: 0.5, fontFace: MONO, fontSize: 15, color: TEXT });
 s.addText('Requirements → design → AI-generated first version → tests → review → launch', { x: 0.8, y: 6.3, w: 12, h: 0.5, fontFace: MONO, fontSize: 13, color: MUTED });
 
 // 2 history
@@ -41,11 +42,11 @@ const steps = [
   ['05', 'Debugging', 'Sticky header covered headings; header broke at 320 px'],
   ['06', 'Refactoring', 'Test suite 100 s → 19 s, new regression check'],
   ['07', 'Review', '11 findings: 7 accepted, 1 corrected, 3 rejected'],
-  ['08', 'Launch', 'InfinityFree upload, live tests, tag v1.0 (next)'],
+  ['08', 'Launch', 'Live on rauan-assetov-kbtu.xo.je since 2026-12-01, 54/54 checks on the live site'],
 ];
 steps.forEach(([n, t, d], i) => {
   const y = 1.75 + i * 0.66;
-  s.addShape(pptx.ShapeType.ellipse, { x: 0.7, y: y + 0.12, w: 0.22, h: 0.22, fill: { color: i < 7 ? ACC : '2A303B' }, line: { color: ACC } });
+  s.addShape(pptx.ShapeType.ellipse, { x: 0.7, y: y + 0.12, w: 0.22, h: 0.22, fill: { color: ACC }, line: { color: ACC } });
   if (i < steps.length - 1) s.addShape(pptx.ShapeType.line, { x: 0.81, y: y + 0.34, w: 0, h: 0.44, line: { color: '2A303B', width: 1.5 } });
   s.addText(n, { x: 1.1, y, w: 0.6, h: 0.45, fontFace: MONO, fontSize: 13, color: ACC });
   s.addText(t, { x: 1.7, y, w: 2.4, h: 0.45, fontFace: SANS, fontSize: 17, bold: true, color: TEXT });
@@ -62,12 +63,12 @@ bullets(s, [
   'No cookies of its own, no analytics, no third-party requests',
   'HTTPS redirect, CSP script-src \'self\', HSTS, nosniff',
 ]);
-img(s, 'docs/evidence/screens/desktop-en-top.png', 7.1, 1.9, 5.6, 3.5);
+img(s, 'docs/evidence/live-screens/desktop-en-top.png', 7.1, 1.9, 5.6, 3.5);
 
 // 4 mobile
-s = slide('Responsive and multilingual', 'Same page at 375 px in kk / ru / en');
+s = slide('Responsive and multilingual', 'Live site at 375 px in kk / ru / en');
 ['kk', 'ru', 'en'].forEach((l, i) => {
-  img(s, `docs/evidence/screens/mobile-${l}.png`, 0.9 + i * 4.1, 1.75, 3.4, 5.2);
+  img(s, `docs/evidence/live-screens/mobile-${l}.png`, 0.9 + i * 4.1, 1.75, 3.4, 5.2);
   s.addText(l.toUpperCase(), { x: 0.9 + i * 4.1, y: 6.95, w: 3.4, h: 0.35, align: 'center', fontFace: MONO, fontSize: 13, color: ACC });
 });
 
@@ -91,7 +92,7 @@ s = slide('Testing and quality', 'Every acceptance criterion has a test');
 bullets(s, [
   'Defects found and fixed: guessed language saved forever, wrong footer link, LF in mailto body, heading under sticky header, header wrap at 320 px',
   'Failure handling: language file returns 500 → text stays, message shown, no JS error',
-  'Still to run: tests on the live URL and a manual test with a classmate',
+  'Live site: 54/54 in both browsers, HTTPS, headers and cookies checked; still to run: manual test with a classmate',
 ], { y: 3.8, w: 12.1, h: 3.2, fontSize: 16 });
 
 // 7 AI workflow
@@ -125,8 +126,8 @@ s.addTable([
   ['01_Report.pdf', 'requirements, privacy, design, tests, traceability, review, deployment, reflection'],
   ['02_Source.txt', 'github.com/fluffy-dev/tsis01-24B030984'],
   ['03_AI_Evidence.pdf', '6 exchanges verbatim + review table'],
-  ['04_Demo.txt', 'public HTTPS URL, commit v1.0, known limitations'],
-  ['Next', 'upload to InfinityFree, live tests, manual test, tag v1.0'],
+  ['04_Demo.txt', 'https://rauan-assetov-kbtu.xo.je/, commit v1.0, known limitations'],
+  ['Next', 'manual test with a classmate, teacher checkpoints, tag v1.0'],
 ].map(r => [{ text: r[0], options: { fontFace: MONO, color: ACC } }, { text: r[1], options: { color: TEXT } }]),
 { x: 0.6, y: 1.9, w: 12.1, colW: [3, 9.1], fontFace: SANS, fontSize: 16, fill: { color: SURF }, border: { type: 'solid', color: '2A303B', pt: 1 }, rowH: 0.7 });
 

@@ -6,7 +6,7 @@ Rauan Assetov · 24B030984 · KBTU · Software Engineering course, TSIS #01
 
 ## Links
 
-- Website: https://[[FACT:SITE_URL]]/ (InfinityFree, HTTPS)
+- Website: https://rauan-assetov-kbtu.xo.je/ (InfinityFree, HTTPS)
 - Repository: https://github.com/fluffy-dev/tsis01-24B030984
 - Release: tag `v1.0`
 - AI tool: Claude Code CLI (model claude-opus-5-5), exchanges in [`ai/`](ai/)
@@ -24,7 +24,8 @@ npm ci
 npm start            # http://127.0.0.1:8080/
 npm test             # browser checks in Chromium and WebKit (AC-01..AC-15 and extra checks)
 npm run facts        # lists personal-fact placeholders that are still empty
-BASE_URL=https://<site>/ npm test   # same checks against the hosted site
+BASE_URL=https://rauan-assetov-kbtu.xo.je/ npm test   # same checks against the hosted site
+npm run live -- https://rauan-assetov-kbtu.xo.je/      # hosting checks (redirect, certificate, headers, cookies)
 sh tools/build-pdf.sh                # rebuild submission/01_Report.pdf and 03_AI_Evidence.pdf
 node tools/screens.mjs               # screenshots kk/ru/en, desktop and 375 px -> docs/evidence/screens/
 npm i --no-save pptxgenjs@4 && node tools/build-slides.cjs   # submission/05_presentation.pptx
