@@ -73,32 +73,44 @@
   },
   "projects": {
     "title": "Projects",
-    "intro": "Public repositories on GitHub.",
+    "intro": "An open-source contribution and my public repositories on GitHub.",
     "more": "All repositories on GitHub",
     "items": [
       {
-        "name": "aura",
-        "stack": "JavaScript",
-        "desc": "Fast typing practice site.",
-        "url": "https://github.com/fluffy-dev/aura"
+        "name": "gunicorn (contribution)",
+        "stack": "Python · open source",
+        "desc": "Opt-in HTTP/2 cleartext (h2c, prior knowledge) for the gthread worker. My commits were merged into the main repository and shipped in gunicorn 27.0.1.",
+        "url": "https://github.com/benoitc/gunicorn/pull/3663"
+      },
+      {
+        "name": "The-Loom",
+        "stack": "Python",
+        "desc": "Web IDE where several people edit one project at the same time, in real time.",
+        "url": "https://github.com/fluffy-dev/The-Loom"
       },
       {
         "name": "RaftProject",
-        "stack": "Python",
+        "stack": "Python · FastAPI",
         "desc": "Raft consensus design on FastAPI.",
         "url": "https://github.com/fluffy-dev/RaftProject"
       },
       {
-        "name": "UnifiedStudentPortal",
-        "stack": "Java",
-        "desc": "Object-oriented programming course project, 2026.",
-        "url": "https://github.com/fluffy-dev/UnifiedStudentPortal"
+        "name": "SagaMicroservice",
+        "stack": "Python",
+        "desc": "Saga pattern inside one service: an e-commerce checkout with payment, inventory and shipping steps.",
+        "url": "https://github.com/fluffy-dev/SagaMicroservice"
       },
       {
-        "name": "SoftwareEngineeringAssignment6",
-        "stack": "JavaScript",
-        "desc": "The same lab equipment loan feature built with code (Node.js) and with low-code (Node-RED), compared with one test suite.",
-        "url": "https://github.com/fluffy-dev/SoftwareEngineeringAssignment6"
+        "name": "StoryGenerator",
+        "stack": "Python · PHP",
+        "desc": "FastAPI service and a Yii2 (PHP) front end that generate stories with the OpenAI API.",
+        "url": "https://github.com/fluffy-dev/StoryGenerator"
+      },
+      {
+        "name": "WildberriesVisualization",
+        "stack": "Python",
+        "desc": "Simple analytics service for Wildberries products with charts on the front end.",
+        "url": "https://github.com/fluffy-dev/WildberriesVisualization"
       }
     ]
   },

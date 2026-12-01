@@ -73,32 +73,44 @@
   },
   "projects": {
     "title": "Проекты",
-    "intro": "Открытые репозитории на GitHub.",
+    "intro": "Вклад в open source и мои открытые репозитории на GitHub.",
     "more": "Все репозитории на GitHub",
     "items": [
       {
-        "name": "aura",
-        "stack": "JavaScript",
-        "desc": "Сайт для тренировки быстрой печати.",
-        "url": "https://github.com/fluffy-dev/aura"
+        "name": "gunicorn (вклад)",
+        "stack": "Python · open source",
+        "desc": "Опциональный HTTP/2 без TLS (h2c, prior knowledge) для воркера gthread. Мои коммиты влиты в основной репозиторий и вошли в релиз gunicorn 27.0.1.",
+        "url": "https://github.com/benoitc/gunicorn/pull/3663"
+      },
+      {
+        "name": "The-Loom",
+        "stack": "Python",
+        "desc": "Веб-IDE, в которой несколько человек одновременно редактируют один проект в реальном времени.",
+        "url": "https://github.com/fluffy-dev/The-Loom"
       },
       {
         "name": "RaftProject",
-        "stack": "Python",
+        "stack": "Python · FastAPI",
         "desc": "Проектирование консенсуса Raft на FastAPI.",
         "url": "https://github.com/fluffy-dev/RaftProject"
       },
       {
-        "name": "UnifiedStudentPortal",
-        "stack": "Java",
-        "desc": "Курсовой проект по объектно-ориентированному программированию, 2026.",
-        "url": "https://github.com/fluffy-dev/UnifiedStudentPortal"
+        "name": "SagaMicroservice",
+        "stack": "Python",
+        "desc": "Паттерн Saga внутри одного сервиса: оформление заказа с шагами оплаты, склада и доставки.",
+        "url": "https://github.com/fluffy-dev/SagaMicroservice"
       },
       {
-        "name": "SoftwareEngineeringAssignment6",
-        "stack": "JavaScript",
-        "desc": "Одна и та же функция выдачи лабораторного оборудования, сделанная кодом (Node.js) и в low-code (Node-RED) и сравнённая одним набором тестов.",
-        "url": "https://github.com/fluffy-dev/SoftwareEngineeringAssignment6"
+        "name": "StoryGenerator",
+        "stack": "Python · PHP",
+        "desc": "Сервис на FastAPI и интерфейс на Yii2 (PHP), которые генерируют истории через OpenAI API.",
+        "url": "https://github.com/fluffy-dev/StoryGenerator"
+      },
+      {
+        "name": "WildberriesVisualization",
+        "stack": "Python",
+        "desc": "Простой сервис аналитики товаров Wildberries с графиками на фронтенде.",
+        "url": "https://github.com/fluffy-dev/WildberriesVisualization"
       }
     ]
   },

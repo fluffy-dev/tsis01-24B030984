@@ -73,32 +73,44 @@
   },
   "projects": {
     "title": "Жобалар",
-    "intro": "GitHub-тағы ашық репозиторийлер.",
+    "intro": "Open source жобасына қосқан үлесім және GitHub-тағы ашық репозиторийлерім.",
     "more": "GitHub-тағы барлық репозиторийлер",
     "items": [
       {
-        "name": "aura",
-        "stack": "JavaScript",
-        "desc": "Жылдам теруге жаттығатын сайт.",
-        "url": "https://github.com/fluffy-dev/aura"
+        "name": "gunicorn (үлес)",
+        "stack": "Python · open source",
+        "desc": "gthread воркеріне TLS-сіз HTTP/2 (h2c, prior knowledge) қолдауы, қосымша опция ретінде. Менің коммиттерім негізгі репозиторийге біріктіріліп, gunicorn 27.0.1 нұсқасына енді.",
+        "url": "https://github.com/benoitc/gunicorn/pull/3663"
+      },
+      {
+        "name": "The-Loom",
+        "stack": "Python",
+        "desc": "Бірнеше адам бір жобаны нақты уақытта бірге өңдейтін веб-IDE.",
+        "url": "https://github.com/fluffy-dev/The-Loom"
       },
       {
         "name": "RaftProject",
-        "stack": "Python",
+        "stack": "Python · FastAPI",
         "desc": "FastAPI негізіндегі Raft консенсусының жобалауы.",
         "url": "https://github.com/fluffy-dev/RaftProject"
       },
       {
-        "name": "UnifiedStudentPortal",
-        "stack": "Java",
-        "desc": "Объектіге бағытталған программалау пәні бойынша курстық жоба, 2026.",
-        "url": "https://github.com/fluffy-dev/UnifiedStudentPortal"
+        "name": "SagaMicroservice",
+        "stack": "Python",
+        "desc": "Бір сервис ішіндегі Saga үлгісі: төлем, қойма және жеткізу қадамдары бар тапсырыс рәсімдеу.",
+        "url": "https://github.com/fluffy-dev/SagaMicroservice"
       },
       {
-        "name": "SoftwareEngineeringAssignment6",
-        "stack": "JavaScript",
-        "desc": "Зертханалық жабдықты беру функциясы екі тәсілмен жасалған: кодпен (Node.js) және low-code арқылы (Node-RED); екеуі бір тест жиынтығымен салыстырылды.",
-        "url": "https://github.com/fluffy-dev/SoftwareEngineeringAssignment6"
+        "name": "StoryGenerator",
+        "stack": "Python · PHP",
+        "desc": "OpenAI API арқылы әңгімелер жасайтын FastAPI сервисі мен Yii2 (PHP) интерфейсі.",
+        "url": "https://github.com/fluffy-dev/StoryGenerator"
+      },
+      {
+        "name": "WildberriesVisualization",
+        "stack": "Python",
+        "desc": "Wildberries тауарларын талдайтын, фронтендте графиктер көрсететін қарапайым сервис.",
+        "url": "https://github.com/fluffy-dev/WildberriesVisualization"
       }
     ]
   },

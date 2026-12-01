@@ -12,7 +12,7 @@ All visible text is stored in `src/content/kk.json`, `src/content/ru.json` and `
 | education | KBTU, my major and year, previous high school (name and city only) | yes | yes | yes | me |
 | subjects | completed subjects with a short description | yes | yes | yes | me, checked against the course descriptions |
 | activities | interests, achievements, extracurricular activities | yes | yes | yes | me |
-| projects | project cards with public GitHub links | yes | yes | yes | me; repositories are my own public repos |
+| projects | project cards with public GitHub links | yes | yes | yes | me; my own public repos, plus my merged commits in benoitc/gunicorn (PR #3663, released in 27.0.1) |
 | plans | study and career plans | yes | yes | yes | me |
 | contact | form labels, validation messages, public profile links | yes | yes | yes | me |
 | privacy | short statement on the main page, full statement on `privacy.html` | yes | yes | yes | me |
