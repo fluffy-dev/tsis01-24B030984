@@ -1,7 +1,7 @@
 // Browser checks for the site (npm test). Runs every check in Chromium and WebKit (NFR-08).
 // Usage: node tests/check.mjs [chromium|webkit]     BASE_URL=https://... node tests/check.mjs
 // Output: one line per check "PASS|FAIL <browser> <name> [details]", a summary,
-// docs/evidence/check-<browser>.txt, exit code 1 if any check failed.
+// docs/evidence/check-<browser>.txt (check-live-<browser>.txt with BASE_URL), exit code 1 if any check failed.
 // Check names start with the acceptance criterion id (AC-01..AC-15); extra checks start with "X-".
 //
 // Pages: most checks use at(), one reused tab per viewport. The language is always in the URL
@@ -58,7 +58,16 @@ const url = (path = '', params = {}) => {
   return u.href;
 };
 const PAGES = { index: '', privacy: 'privacy.html', notfound: MISSING };
-const fetchText = async (path) => (await fetch(url(path))).text();
+let fetchText = async (path) => (await fetch(url(path))).text();
+// InfinityFree answers plain HTTP clients with a JavaScript bot check (__test cookie),
+// so on the live site raw files are read through a headless browser that has passed it.
+let fetcher = null;
+if (process.env.BASE_URL) {
+  fetcher = await chromium.launch({ headless: true, args: CHROMIUM_ARGS });
+  const ctx = await fetcher.newContext();
+  await (await ctx.newPage()).goto(BASE, { waitUntil: 'networkidle' });
+  fetchText = async (path) => (await ctx.request.get(url(path))).text();
+}
 const DICT = {};
 for (const l of LANGS) DICT[l] = JSON.parse(await fetchText(`content/${l}.json`));
 
@@ -651,8 +660,10 @@ for (const name of names) {
   allForeign.clear();
   const { lines, failed } = await runBrowser(name);
   totalFailed += failed;
-  writeFileSync(join(EVIDENCE, `check-${name}.txt`), `${lines.join('\n')}\n`);
+  // live runs get their own file so the local evidence is kept
+  writeFileSync(join(EVIDENCE, `check-${process.env.BASE_URL ? 'live-' : ''}${name}.txt`), `${lines.join('\n')}\n`);
 }
 server?.close();
+await fetcher?.close();
 console.log(totalFailed ? `\n${totalFailed} check(s) failed` : '\nall checks passed');
 if (totalFailed) process.exitCode = 1;
