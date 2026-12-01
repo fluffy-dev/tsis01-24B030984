@@ -31,9 +31,9 @@ No photos, certificates, logos of other organisations or third-party images are 
 | Completed subjects (names and descriptions) | public | subjects |
 | Interests, achievements, activities | public, only what I am fine to show | activities |
 | GitHub profile `fluffy-dev` | public | projects, contact |
-| Public contact address (a dedicated or university mailbox, not my personal one) | public | contact form target |
+| Contact address `asetovrauan0@gmail.com` (already public on my GitHub profile) | public | contact block and form target |
 | Student ID | public only in the repository name and submission files, because the course requires it; not shown on the site | repo |
-| Personal e-mail used for git commits | private | not on the site |
+| Other personal e-mail addresses | private | not on the site |
 | Grades, GPA, transcripts | omitted | - |
 | Phone number, home address, date of birth | omitted | - |
 | Photos of me, family or friends | omitted | - |
@@ -53,7 +53,7 @@ The site contains no information or photos about other people. Team projects are
 | False claims | AI writes "won olympiad", "fluent in five languages", "3rd-year" without checking | Every personal fact is entered by me; AI text with claims is checked line by line (see `ai/exchange-01.md`, problems found) |
 | Bias in generated text | AI makes the text sound boastful in English and stiff or wrong in Kazakh; gendered or stereotyped phrasing | I read all three versions; Kazakh text uses neutral literary forms; no superlatives about myself |
 | Account security | Losing the InfinityFree or GitHub account, leaked FTP password in a commit | 2FA on GitHub; unique passwords in a password manager; FTP credentials never stored in the repo; `.gitignore` blocks `.env` and FTP config files |
-| Spam | Public address gets spam | The address is not in the HTML source (it is loaded from the content file) and it is a dedicated mailbox I can replace |
+| Spam | Public address gets spam | The address is not in the HTML source (it is loaded from the content file); it is the same address that is already public on my GitHub profile, so the site adds no new exposure |
 
 ## Contact method
 

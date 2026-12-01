@@ -1,6 +1,6 @@
 # Testing, security and quality
 
-All executed tests are in [`tests.csv`](tests.csv) (T-01..T-27). Every acceptance criterion AC-01..AC-15 has at least one test. The traceability table AC → story → requirement → test → result is generated from the two CSV files into the report.
+All executed tests are in [`tests.csv`](tests.csv) (T-01..T-33). Every acceptance criterion AC-01..AC-15 has at least one test. The traceability table AC → story → requirement → test → result is generated from the two CSV files into the report.
 
 ## Automated checks
 
@@ -10,7 +10,7 @@ All executed tests are in [`tests.csv`](tests.csv) (T-01..T-27). Every acceptanc
 | Lighthouse 12.8.2, mobile | accessibility, performance, best practices, SEO | 100 / 90 / 100 / 100 | `docs/evidence/lighthouse-local.txt` |
 | Playwright probe (one-off) | language file answered with HTTP 500 | text kept, status message, no JS error, retry works | `docs/evidence/error-handling-probe.txt` |
 | Playwright probe (one-off) | anchor jump under sticky header, header at 320 px | 2 defects found, fixed, re-tested | `ai/exchange-04.md` |
-| `npm run facts` | personal data placeholders left | not empty yet, must be 0 before release | console |
+| `npm run facts` | personal data placeholders left | only `SITE_URL` in README and deployment doc (filled after upload); 0 in `src/` | console |
 
 The suite was written with Claude (exchange 03), then refactored (exchange 05). I ran it myself after each change.
 
@@ -61,4 +61,3 @@ Defects from the agentic review are in [`05_ai_review.md`](05_ai_review.md).
 | `BASE_URL=https://<site>/ npm test` against the hosted site | after upload |
 | Manual checks in `06_deployment.md` (redirect, UTF-8, all languages, phone) | after upload |
 | Manual user test with a classmate (table above) | after upload |
-| AC-08 and AC-09 re-run with real personal data | after facts are filled |

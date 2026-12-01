@@ -82,7 +82,7 @@ s.addText([
 
 // 6 testing
 s = slide('Testing and quality', 'Every acceptance criterion has a test');
-[['54/54', 'checks in Chromium'], ['54/54', 'checks in WebKit'], ['100', 'Lighthouse accessibility'], ['31', 'logged test runs (T-01..T-31)']].forEach(([n, t], i) => {
+[['54/54', 'checks in Chromium'], ['54/54', 'checks in WebKit'], ['100', 'Lighthouse accessibility'], ['33', 'logged test runs (T-01..T-33)']].forEach(([n, t], i) => {
   const x = 0.6 + i * 3.1;
   s.addShape(pptx.ShapeType.rect, { x, y: 1.8, w: 2.85, h: 1.6, fill: { color: SURF }, line: { color: '2A303B' } });
   s.addText(n, { x, y: 1.9, w: 2.85, h: 0.8, align: 'center', fontFace: MONO, fontSize: 32, bold: true, color: ACC });

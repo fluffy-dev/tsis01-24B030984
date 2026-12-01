@@ -21,7 +21,7 @@ The biggest change between the first output and now is in testing. The suite the
 ## Remaining limitations
 
 - The site is not uploaded yet. HTTPS, the `.htaccess` headers, the InfinityFree bot-check cookie and the hosted file paths are still unverified.
-- My personal details (major, school, subjects, activities, plans, contact address) are still placeholders. AC-08 and AC-09 must be re-run with the real text.
+- My personal details were filled in on 2026-12-01 and AC-08 and AC-09 were re-run with the real text. The subject descriptions still need a final read against the course syllabi.
 - The manual test with a classmate has not happened.
 - The contact form depends on the visitor having a mail app, and very long Cyrillic messages can be too long for some mail apps.
 - Without JavaScript the page shows only short English labels.
