@@ -34,41 +34,71 @@
   },
   "intro": {
     "name": "Rauan Assetov",
-    "role": "Student at Kazakh-British Technical University (KBTU)",
-    "summary": "[[FACT:INTRO_SUMMARY]]",
+    "role": "Software Engineering student at Kazakh-British Technical University (KBTU)",
+    "summary": "Third-year Software Engineering student at KBTU. I build backend services in Python, and my HTTP/2 (h2c) commits were merged into gunicorn.",
     "avatarAlt": "Initials: RA"
   },
   "education": {
     "title": "Education",
     "items": [
       {
-        "period": "[[FACT:KBTU_YEARS]]",
+        "period": "2024 – now",
         "name": "Kazakh-British Technical University (KBTU)",
-        "detail": "Major: [[FACT:MAJOR]]. Year of study: [[FACT:YEAR]]."
+        "detail": "Major: Software Engineering, 3rd year."
       },
       {
-        "period": "[[FACT:SCHOOL_YEARS]]",
-        "name": "[[FACT:SCHOOL_NAME]]",
-        "detail": "School, [[FACT:SCHOOL_CITY]]"
+        "period": "until 2024",
+        "name": "School No. 76",
+        "detail": "Secondary school, Almaty"
       }
     ]
   },
   "subjects": {
     "title": "Completed subjects",
     "items": [
-      { "name": "[[FACT:SUBJECT_1_NAME]]", "desc": "[[FACT:SUBJECT_1_DESC]]" },
-      { "name": "[[FACT:SUBJECT_2_NAME]]", "desc": "[[FACT:SUBJECT_2_DESC]]" },
-      { "name": "[[FACT:SUBJECT_3_NAME]]", "desc": "[[FACT:SUBJECT_3_DESC]]" },
-      { "name": "[[FACT:SUBJECT_4_NAME]]", "desc": "[[FACT:SUBJECT_4_DESC]]" },
-      { "name": "[[FACT:SUBJECT_5_NAME]]", "desc": "[[FACT:SUBJECT_5_DESC]]" }
+      {
+        "name": "Programming Principles 2",
+        "desc": "Lab works on core programming practice; my solutions are in the public PP2 repository."
+      },
+      {
+        "name": "Object-Oriented Programming",
+        "desc": "Object-oriented design in Java; with my team I built the Unified Student Portal project."
+      },
+      {
+        "name": "Web Development",
+        "desc": "Web development labs and the team project TypeCat, a competitive typing platform built as microservices."
+      },
+      {
+        "name": "Software Engineering",
+        "desc": "Requirements, UML models, testing and AI-assisted development, practised in assignments 4–6 and in this TSIS project."
+      }
     ]
   },
   "activities": {
     "title": "Interests and activities",
     "groups": [
-      { "title": "Interests", "items": ["[[FACT:INTERESTS]]"] },
-      { "title": "Achievements", "items": ["[[FACT:ACHIEVEMENT_1]]", "[[FACT:ACHIEVEMENT_2]]"] },
-      { "title": "Extracurricular activities", "items": ["[[FACT:ACTIVITY_1]]", "[[FACT:ACTIVITY_2]]"] }
+      {
+        "title": "Interests",
+        "items": [
+          "Backend development",
+          "Distributed systems: Raft, the Saga pattern",
+          "Asynchronous Python",
+          "Rust"
+        ]
+      },
+      {
+        "title": "Achievements",
+        "items": [
+          "My HTTP/2 cleartext (h2c) commits were merged into benoitc/gunicorn and released in version 27.0.1 (first opened as PR #3663, merged through PR #3706)."
+        ]
+      },
+      {
+        "title": "Extracurricular activities",
+        "items": [
+          "Solving algorithm problems on LeetCode and Codeforces (public Code-Problem-Solving-Vault repository)",
+          "Learning Rust on my own (RustLearn repository)"
+        ]
+      }
     ]
   },
   "projects": {
@@ -116,14 +146,14 @@
   },
   "plans": {
     "title": "Plans",
-    "short": "[[FACT:PLANS_SHORT]]",
-    "long": "[[FACT:PLANS_LONG]]"
+    "short": "Finish my bachelor's degree at KBTU and keep contributing to open-source Python projects.",
+    "long": "Work as a backend engineer on distributed systems."
   },
   "contact": {
     "title": "Contact",
     "intro": "Write to me with the form. It opens your own mail app with the message ready. This site does not send or store anything.",
     "emailLabel": "E-mail:",
-    "email": "[[FACT:CONTACT_EMAIL]]",
+    "email": "asetovrauan0@gmail.com",
     "github": "GitHub: fluffy-dev",
     "name": "Name",
     "topic": "Topic",

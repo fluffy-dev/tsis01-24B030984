@@ -34,41 +34,71 @@
   },
   "intro": {
     "name": "Рауан Асетов",
-    "role": "Студент Казахстанско-Британского технического университета (КБТУ)",
-    "summary": "[[FACT:INTRO_SUMMARY]]",
+    "role": "Студент специальности Software Engineering в Казахстанско-Британском техническом университете (КБТУ)",
+    "summary": "Студент 3 курса КБТУ по специальности Software Engineering. Разрабатываю backend-сервисы на Python; мои коммиты с поддержкой HTTP/2 (h2c) приняты в gunicorn.",
     "avatarAlt": "Инициалы: RA"
   },
   "education": {
     "title": "Образование",
     "items": [
       {
-        "period": "[[FACT:KBTU_YEARS]]",
+        "period": "2024 – сейчас",
         "name": "Казахстанско-Британский технический университет (КБТУ)",
-        "detail": "Специальность: [[FACT:MAJOR]]. Курс: [[FACT:YEAR]]."
+        "detail": "Специальность: Software Engineering (программная инженерия), 3 курс."
       },
       {
-        "period": "[[FACT:SCHOOL_YEARS]]",
-        "name": "[[FACT:SCHOOL_NAME]]",
-        "detail": "Школа, [[FACT:SCHOOL_CITY]]"
+        "period": "до 2024",
+        "name": "Школа № 76",
+        "detail": "Средняя школа, Алматы"
       }
     ]
   },
   "subjects": {
     "title": "Пройденные предметы",
     "items": [
-      { "name": "[[FACT:SUBJECT_1_NAME]]", "desc": "[[FACT:SUBJECT_1_DESC]]" },
-      { "name": "[[FACT:SUBJECT_2_NAME]]", "desc": "[[FACT:SUBJECT_2_DESC]]" },
-      { "name": "[[FACT:SUBJECT_3_NAME]]", "desc": "[[FACT:SUBJECT_3_DESC]]" },
-      { "name": "[[FACT:SUBJECT_4_NAME]]", "desc": "[[FACT:SUBJECT_4_DESC]]" },
-      { "name": "[[FACT:SUBJECT_5_NAME]]", "desc": "[[FACT:SUBJECT_5_DESC]]" }
+      {
+        "name": "Принципы программирования 2",
+        "desc": "Лабораторные работы по основам практического программирования; мои решения лежат в открытом репозитории PP2."
+      },
+      {
+        "name": "Объектно-ориентированное программирование",
+        "desc": "Объектно-ориентированное проектирование на Java; в команде мы сделали проект Unified Student Portal."
+      },
+      {
+        "name": "Веб-разработка",
+        "desc": "Лабораторные по веб-разработке и командный проект TypeCat — соревновательная платформа для тренировки скорости печати на микросервисах."
+      },
+      {
+        "name": "Программная инженерия",
+        "desc": "Требования, UML-модели, тестирование и разработка с помощью ИИ на практике в заданиях 4–6 и в этом проекте TSIS."
+      }
     ]
   },
   "activities": {
     "title": "Увлечения и внеучебная деятельность",
     "groups": [
-      { "title": "Интересы", "items": ["[[FACT:INTERESTS]]"] },
-      { "title": "Достижения", "items": ["[[FACT:ACHIEVEMENT_1]]", "[[FACT:ACHIEVEMENT_2]]"] },
-      { "title": "Внеучебная деятельность", "items": ["[[FACT:ACTIVITY_1]]", "[[FACT:ACTIVITY_2]]"] }
+      {
+        "title": "Интересы",
+        "items": [
+          "Backend-разработка",
+          "Распределённые системы: Raft, паттерн Saga",
+          "Асинхронный Python",
+          "Rust"
+        ]
+      },
+      {
+        "title": "Достижения",
+        "items": [
+          "Мои коммиты с поддержкой HTTP/2 без TLS (h2c) приняты в benoitc/gunicorn и вошли в версию 27.0.1 (сначала PR #3663, слиты через PR #3706)."
+        ]
+      },
+      {
+        "title": "Внеучебная деятельность",
+        "items": [
+          "Решаю алгоритмические задачи на LeetCode и Codeforces (открытый репозиторий Code-Problem-Solving-Vault)",
+          "Самостоятельно изучаю Rust (репозиторий RustLearn)"
+        ]
+      }
     ]
   },
   "projects": {
@@ -116,14 +146,14 @@
   },
   "plans": {
     "title": "Планы",
-    "short": "[[FACT:PLANS_SHORT]]",
-    "long": "[[FACT:PLANS_LONG]]"
+    "short": "Окончить бакалавриат в КБТУ и продолжать вносить вклад в open-source проекты на Python.",
+    "long": "Работать backend-инженером в области распределённых систем."
   },
   "contact": {
     "title": "Контакты",
     "intro": "Напишите мне через форму. Она откроет вашу почтовую программу с готовым письмом. Сайт ничего не отправляет и не хранит.",
     "emailLabel": "Почта:",
-    "email": "[[FACT:CONTACT_EMAIL]]",
+    "email": "asetovrauan0@gmail.com",
     "github": "GitHub: fluffy-dev",
     "name": "Имя",
     "topic": "Тема",

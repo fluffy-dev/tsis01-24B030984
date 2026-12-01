@@ -34,41 +34,71 @@
   },
   "intro": {
     "name": "Рауан Асетов",
-    "role": "Қазақстан-Британ техникалық университетінің (ҚБТУ) студенті",
-    "summary": "[[FACT:INTRO_SUMMARY]]",
+    "role": "Қазақстан-Британ техникалық университетінің (ҚБТУ) Software Engineering мамандығының студенті",
+    "summary": "ҚБТУ-дың Software Engineering мамандығы бойынша 3-курс студентімін. Python-да backend-сервистер әзірлеймін; HTTP/2 (h2c) қолдауы бар коммиттерім gunicorn жобасына қабылданды.",
     "avatarAlt": "Бас әріптер: RA"
   },
   "education": {
     "title": "Білім",
     "items": [
       {
-        "period": "[[FACT:KBTU_YEARS]]",
+        "period": "2024 – қазір",
         "name": "Қазақстан-Британ техникалық университеті (ҚБТУ)",
-        "detail": "Мамандығы: [[FACT:MAJOR]]. Курс: [[FACT:YEAR]]."
+        "detail": "Мамандығы: Software Engineering (бағдарламалық инженерия), 3-курс."
       },
       {
-        "period": "[[FACT:SCHOOL_YEARS]]",
-        "name": "[[FACT:SCHOOL_NAME]]",
-        "detail": "Мектеп, [[FACT:SCHOOL_CITY]]"
+        "period": "2024 жылға дейін",
+        "name": "№ 76 мектеп",
+        "detail": "Орта мектеп, Алматы"
       }
     ]
   },
   "subjects": {
     "title": "Аяқталған пәндер",
     "items": [
-      { "name": "[[FACT:SUBJECT_1_NAME]]", "desc": "[[FACT:SUBJECT_1_DESC]]" },
-      { "name": "[[FACT:SUBJECT_2_NAME]]", "desc": "[[FACT:SUBJECT_2_DESC]]" },
-      { "name": "[[FACT:SUBJECT_3_NAME]]", "desc": "[[FACT:SUBJECT_3_DESC]]" },
-      { "name": "[[FACT:SUBJECT_4_NAME]]", "desc": "[[FACT:SUBJECT_4_DESC]]" },
-      { "name": "[[FACT:SUBJECT_5_NAME]]", "desc": "[[FACT:SUBJECT_5_DESC]]" }
+      {
+        "name": "Бағдарламалау принциптері 2",
+        "desc": "Практикалық бағдарламалау негіздері бойынша зертханалық жұмыстар; шешімдерім PP2 ашық репозиторийінде."
+      },
+      {
+        "name": "Объектіге бағытталған бағдарламалау",
+        "desc": "Java тіліндегі объектіге бағытталған жобалау; командамен Unified Student Portal жобасын жасадық."
+      },
+      {
+        "name": "Веб-әзірлеу",
+        "desc": "Веб-әзірлеу бойынша зертханалық жұмыстар және TypeCat командалық жобасы — микросервистерге құрылған, жылдам теруден жарысатын платформа."
+      },
+      {
+        "name": "Бағдарламалық инженерия",
+        "desc": "Талаптар, UML модельдері, тестілеу және ЖИ көмегімен әзірлеу: 4–6 тапсырмаларда және осы TSIS жобасында қолданылды."
+      }
     ]
   },
   "activities": {
     "title": "Қызығушылықтар мен оқудан тыс қызмет",
     "groups": [
-      { "title": "Қызығушылықтар", "items": ["[[FACT:INTERESTS]]"] },
-      { "title": "Жетістіктер", "items": ["[[FACT:ACHIEVEMENT_1]]", "[[FACT:ACHIEVEMENT_2]]"] },
-      { "title": "Оқудан тыс қызмет", "items": ["[[FACT:ACTIVITY_1]]", "[[FACT:ACTIVITY_2]]"] }
+      {
+        "title": "Қызығушылықтар",
+        "items": [
+          "Backend-әзірлеу",
+          "Таратылған жүйелер: Raft, Saga паттерні",
+          "Асинхронды Python",
+          "Rust"
+        ]
+      },
+      {
+        "title": "Жетістіктер",
+        "items": [
+          "HTTP/2 шифрсыз (h2c) қолдауы бар коммиттерім benoitc/gunicorn жобасына қабылданып, 27.0.1 нұсқасына енді (алдымен PR #3663, кейін PR #3706 арқылы біріктірілді)."
+        ]
+      },
+      {
+        "title": "Оқудан тыс қызмет",
+        "items": [
+          "LeetCode пен Codeforces-та алгоритмдік есептер шығарамын (Code-Problem-Solving-Vault ашық репозиторийі)",
+          "Rust тілін өз бетімше үйренемін (RustLearn репозиторийі)"
+        ]
+      }
     ]
   },
   "projects": {
@@ -116,14 +146,14 @@
   },
   "plans": {
     "title": "Жоспарлар",
-    "short": "[[FACT:PLANS_SHORT]]",
-    "long": "[[FACT:PLANS_LONG]]"
+    "short": "ҚБТУ-да бакалавриатты аяқтап, Python тіліндегі ашық бастапқы кодты жобаларға үлес қосуды жалғастыру.",
+    "long": "Таратылған жүйелер саласында backend-инженер болып жұмыс істеу."
   },
   "contact": {
     "title": "Байланыс",
     "intro": "Маған форма арқылы жазыңыз. Ол дайын хатпен өз пошта бағдарламаңызды ашады. Сайт ештеңе жібермейді және сақтамайды.",
     "emailLabel": "Электрондық пошта:",
-    "email": "[[FACT:CONTACT_EMAIL]]",
+    "email": "asetovrauan0@gmail.com",
     "github": "GitHub: fluffy-dev",
     "name": "Атыңыз",
     "topic": "Тақырып",
