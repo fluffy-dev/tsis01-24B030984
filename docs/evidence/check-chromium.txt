@@ -1,4 +1,4 @@
-# npm test: chromium 153.0.8010.12, http://127.0.0.1:49542/, 2026-12-02T06:20:25.656Z
+# npm test: chromium 153.0.8010.12, http://127.0.0.1:54192/, 2026-12-02T06:44:13.064Z
 PASS chromium AC-01 intro with name in h1 visible without scrolling at 1280x800 [h1 at y=135..183]
 PASS chromium AC-01 intro with name in h1 visible without scrolling at 375x667 [h1 at y=213..248]
 PASS chromium AC-02 kk switch from en: html lang, title and every translated element from kk.json [44 elements, no reload]
@@ -27,7 +27,7 @@ PASS chromium AC-13 valid form in ru: mailto: link with encoded subject and body
 PASS chromium AC-14 privacy link from index after choosing RU shows the statement in Russian [7 points in ru]
 PASS chromium AC-14 privacy link from privacy after choosing RU shows the statement in Russian [7 points in ru]
 PASS chromium AC-14 privacy link from notfound after choosing RU shows the statement in Russian [7 points in ru]
-PASS chromium AC-15 main page, language switches and other pages make no third-party requests [15 requests, all to http://127.0.0.1:49542]
+PASS chromium AC-15 main page, language switches and other pages make no third-party requests [15 requests, all to http://127.0.0.1:54192]
 PASS chromium X-guide index: lang-kk/ru/en buttons change html lang [kk, ru, en]
 PASS chromium X-guide index: meta charset utf-8, viewport meta, non-empty title, one h1 [title "Rauan Assetov · student at KBTU"]
 PASS chromium X-guide index: every img has alt [1 img]
@@ -48,8 +48,8 @@ PASS chromium X-NFR-03 anchor jump keeps the h2 below the sticky header [3 secti
 PASS chromium X-FR-05 browser language ru-RU opens Russian and is not saved [ru, nothing saved]
 PASS chromium X-FR-05 unsupported browser language de-DE falls back to English [en]
 PASS chromium X-FR-14 unknown URL returns status 404 with the 404 page and its files [status 404, styled, link home]
-PASS chromium X-NFR-06 main page with all its files (3 languages) is under 200 KB [53.2 KB in 7 responses]
-PASS chromium X-NFR-07 kk.json, ru.json and en.json have exactly the same keys [115 keys each]
+PASS chromium X-NFR-06 main page with all its files (3 languages) is under 200 KB [57.0 KB in 7 responses]
+PASS chromium X-NFR-07 kk.json, ru.json and en.json have exactly the same keys [121 keys each]
 PASS chromium X-NFR-07 every data-i18n / data-list key in the HTML and app.js exists in all JSON files [65 keys]
 PASS chromium X-no "http://" in src/ files (except the SVG xmlns namespace) [10 files scanned]
 PASS chromium X-AC-15 no third-party request during the whole run [none]

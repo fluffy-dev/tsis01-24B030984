@@ -35,7 +35,7 @@
   "intro": {
     "name": "Rauan Assetov",
     "role": "Software Engineering student at Kazakh-British Technical University (KBTU)",
-    "summary": "Third-year Software Engineering student at KBTU. I build backend services in Python, and my HTTP/2 (h2c) commits were merged into gunicorn.",
+    "summary": "Third-year Software Engineering student at KBTU and backend engineer at InvestEngine. My HTTP/2 (h2c) commits were merged into gunicorn.",
     "avatarAlt": "Initials: RA"
   },
   "education": {
@@ -97,6 +97,16 @@
         "items": [
           "Solving algorithm problems on LeetCode and Codeforces (public Code-Problem-Solving-Vault repository)",
           "Learning Rust on my own (RustLearn repository)"
+        ]
+      },
+      {
+        "title": "Work experience",
+        "items": [
+          "Backend Engineer, InvestEngine (London) · since September 2026",
+          "Back End Developer, Zimran · June 2025 – September 2026: owned the subscription and billing module, cut a slow read path from about 10 s to about 1 s, built fiscal invoicing, KYC (SumSub) and GDPR erasure",
+          "Full Stack Developer, MpSysTeam · March 2024 – May 2025: built a seller CRM from zero to production as the only engineer, grown to 10,000+ paying users",
+          "Automation and Backend Engineer, JV Furniture · May 2022 – March 2024: replaced browser bots with direct API clients (a full parse went from about an hour to minutes), ran 20+ bots at 100k+ requests a day",
+          "Informatics teacher, OkBolashak · December 2023 – January 2025: prepared high school students for the UNT in mathematics and computer science"
         ]
       }
     ]
