@@ -62,5 +62,6 @@ Evidence: `docs/evidence/check-live-chromium.txt`, `docs/evidence/check-live-web
 - **No `mail()`** on the free plan, so the contact form uses `mailto:` (D-02).
 - **DNS:** a new InfinityFree domain may need up to 72 hours to resolve worldwide.
 - **Uploads:** one FTP transfer failed and had to be repeated; after each upload I check the file list and run `npm test` with `BASE_URL`.
+- **Rate limit:** on 2026-12-02, after I added the LinkedIn link and re-uploaded `index.html` and `content/*.json`, I ran the full suite twice in a row (Chromium, then WebKit). Chromium passed 54/54. WebKit passed 17 checks and then every page load got `429 Too Many Requests - Scanner activity detected` from the host; a separate probe confirmed the 429 after about 13 quick loads. The site was fine, the host blocked my IP for a while. Evidence: `docs/evidence/check-live-webkit-429-2026-12-02.txt`. Lesson: run live checks one browser at a time with pauses, not back to back.
 - **HSTS** is sent with `max-age=86400` (1 day) on purpose; I raise it only after the certificate has renewed once without problems.
 - Free accounts can be suspended for inactivity or high load; the GitHub repository is the backup of every file.
