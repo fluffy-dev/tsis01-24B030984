@@ -31,6 +31,7 @@ No photos, certificates, logos of other organisations or third-party images are 
 | Completed subjects (names and descriptions) | public | subjects |
 | Interests, achievements, activities | public, only what I am fine to show | activities |
 | GitHub profile `fluffy-dev` | public | projects, contact |
+| LinkedIn profile `rauanassetov` | public | contact |
 | Contact address `asetovrauan0@gmail.com` (already public on my GitHub profile) | public | contact block and form target |
 | Student ID | public only in the repository name and submission files, because the course requires it; not shown on the site | repo |
 | Other personal e-mail addresses | private | not on the site |
