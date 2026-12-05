@@ -1,12 +1,12 @@
 # Supervision checkpoints
 
-Status on 2026-11-30: no checkpoint with the teacher has been held yet. Each section below is filled in right after the meeting. Nothing here is written in advance.
+Status on 2026-12-05 (final): no checkpoint with the teacher was held for this project, so there is no feedback to record. The planned content of each checkpoint is kept below; nothing is invented.
 
 ## 01 Requirements
 
 Planned content: scope, public/private content, user stories, acceptance criteria, backlog (`docs/01_requirements.md`, `docs/02_content_privacy.md`, `docs/requirements.csv`).
 
-- Date: not held yet
+- Date: not held
 - What was shown:
 - Feedback:
 - What changed after it:
@@ -15,7 +15,7 @@ Planned content: scope, public/private content, user stories, acceptance criteri
 
 Planned content: sitemap, wireframes, sequence and component diagrams, architecture, language switching plan (`docs/03_design.md`, `docs/diagrams/`).
 
-- Date: not held yet
+- Date: not held
 - What was shown:
 - Feedback:
 - What changed after it:
@@ -24,7 +24,7 @@ Planned content: sitemap, wireframes, sequence and component diagrams, architect
 
 Planned content: first local version from the AI (`docs/evidence/first-output/`), repository structure, risks.
 
-- Date: not held yet
+- Date: not held
 - What was shown:
 - Feedback:
 - What changed after it:
@@ -33,7 +33,7 @@ Planned content: first local version from the AI (`docs/evidence/first-output/`)
 
 Planned content: traceability table, executed tests, defects, agentic review and fixes (`docs/04_testing.md`, `docs/tests.csv`, `docs/05_ai_review.md`).
 
-- Date: not held yet
+- Date: not held
 - What was shown:
 - Feedback:
 - What changed after it:
@@ -42,7 +42,7 @@ Planned content: traceability table, executed tests, defects, agentic review and
 
 Planned content: public HTTPS URL, final evidence, reflection, short demo.
 
-- Date: not held yet
+- Date: not held
 - What was shown:
 - Feedback:
 - What changed after it:

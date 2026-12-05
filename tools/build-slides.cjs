@@ -92,7 +92,7 @@ s = slide('Testing and quality', 'Every acceptance criterion has a test');
 bullets(s, [
   'Defects found and fixed: guessed language saved forever, wrong footer link, LF in mailto body, heading under sticky header, header wrap at 320 px',
   'Failure handling: language file returns 500 → text stays, message shown, no JS error',
-  'Live site: 54/54 in both browsers, HTTPS, headers and cookies checked; still to run: manual test with a classmate',
+  'Live site: 54/54 in both browsers, HTTPS, headers and cookies checked; classmate tested it on a phone on 5 Dec',
 ], { y: 3.8, w: 12.1, h: 3.2, fontSize: 16 });
 
 // 7 AI workflow
@@ -127,7 +127,7 @@ s.addTable([
   ['02_Source.txt', 'github.com/fluffy-dev/tsis01-24B030984'],
   ['03_AI_Evidence.pdf', '6 exchanges verbatim + review table'],
   ['04_Demo.txt', 'https://rauan-assetov-kbtu.xo.je/, commit v1.0, known limitations'],
-  ['Next', 'manual test with a classmate, teacher checkpoints, tag v1.0'],
+  ['Status', 'tagged v1.0 on 5 Dec; classmate test done; no teacher checkpoint held'],
 ].map(r => [{ text: r[0], options: { fontFace: MONO, color: ACC } }, { text: r[1], options: { color: TEXT } }]),
 { x: 0.6, y: 1.9, w: 12.1, colW: [3, 9.1], fontFace: SANS, fontSize: 16, fill: { color: SURF }, border: { type: 'solid', color: '2A303B', pt: 1 }, rowH: 0.7 });
 

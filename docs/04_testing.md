@@ -18,7 +18,7 @@ The suite was written with Claude (exchange 03), then refactored (exchange 05). 
 
 ## Manual user testing
 
-Status: **not done yet.** The site is online since 2026-12-01; the test is run with a classmate on their own phone and laptop against the hosted version, not my local server. I do not guide them; I only give the tasks and write down what happens.
+Status: **done on 2026-12-05.** The test was run with a classmate on their own phone and laptop against the hosted version, not my local server. I do not guide them; I only give the tasks and write down what happens.
 
 Tasks for the tester:
 
@@ -31,7 +31,7 @@ Tasks for the tester:
 
 | Date | Tester (first name only, with permission) | Device / browser | Task | Observation | Defect? | Fix |
 | --- | --- | --- | --- | --- | --- | --- |
-| | | | | | | |
+| 2026-12-05 | a classmate from my group | own phone, hosted site (model and browser not written down) | tasks 1–6 | did all six tasks without help; language switch, menu, projects and the form errors worked; nothing confusing reported | no | — |
 
 ## Defects and corrections
 
@@ -60,5 +60,5 @@ Defects from the agentic review are in [`05_ai_review.md`](05_ai_review.md).
 
 | Test | When |
 | --- | --- |
-| Manual user test with a classmate (table above) | before the final tag |
-| Check on a real phone (not only the 375 px emulation) | with the classmate test |
+| Manual user test with a classmate (table above) | done 2026-12-05 |
+| Check on a real phone (not only the 375 px emulation) | done 2026-12-05, with the classmate test |

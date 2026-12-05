@@ -83,7 +83,7 @@ I wrote the first draft together with Claude ([exchange 01](../ai/exchange-01.md
 | B-11 | Link check, third-party request check, key parity test, WebKit run | AC-11, AC-15, NFR-07, NFR-08 | medium | done |
 | B-12 | Agentic code review and fixes | all | medium | done |
 | B-13 | Deployment to InfinityFree, tests on the live site | NFR-05 | high | done (2026-12-01) |
-| B-14 | Manual test with a classmate | NFR-03 | medium | planned |
+| B-14 | Manual test with a classmate | NFR-03 | medium | done (2026-12-05) |
 
 Changes after teacher checkpoints are recorded in [`08_checkpoints.md`](08_checkpoints.md).
 

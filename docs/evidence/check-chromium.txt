@@ -1,4 +1,4 @@
-# npm test: chromium 153.0.8010.12, http://127.0.0.1:54192/, 2026-12-02T06:44:13.064Z
+# npm test: chromium 153.0.8010.12, http://127.0.0.1:54752/, 2026-12-05T10:07:27.177Z
 PASS chromium AC-01 intro with name in h1 visible without scrolling at 1280x800 [h1 at y=135..183]
 PASS chromium AC-01 intro with name in h1 visible without scrolling at 375x667 [h1 at y=213..248]
 PASS chromium AC-02 kk switch from en: html lang, title and every translated element from kk.json [44 elements, no reload]
@@ -27,7 +27,7 @@ PASS chromium AC-13 valid form in ru: mailto: link with encoded subject and body
 PASS chromium AC-14 privacy link from index after choosing RU shows the statement in Russian [7 points in ru]
 PASS chromium AC-14 privacy link from privacy after choosing RU shows the statement in Russian [7 points in ru]
 PASS chromium AC-14 privacy link from notfound after choosing RU shows the statement in Russian [7 points in ru]
-PASS chromium AC-15 main page, language switches and other pages make no third-party requests [15 requests, all to http://127.0.0.1:54192]
+PASS chromium AC-15 main page, language switches and other pages make no third-party requests [15 requests, all to http://127.0.0.1:54752]
 PASS chromium X-guide index: lang-kk/ru/en buttons change html lang [kk, ru, en]
 PASS chromium X-guide index: meta charset utf-8, viewport meta, non-empty title, one h1 [title "Rauan Assetov · student at KBTU"]
 PASS chromium X-guide index: every img has alt [1 img]

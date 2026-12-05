@@ -23,7 +23,7 @@ The biggest change between the first output and now is in testing. The suite the
 
 - The host puts its own JavaScript bot check with a `__test` cookie and `?i=1` in front of the site. Clients without JavaScript get an empty reply; my first live test run crashed on it, so the suite now reads files through a browser.
 - My personal details were filled in on 2026-12-01 and AC-08 and AC-09 were re-run with the real text. The subject descriptions still need a final read against the course syllabi.
-- The manual test with a classmate has not happened.
+- The manual test with a classmate happened only on 2026-12-05, the day before the deadline, and I did not write down the phone model and browser. It found no defects, but it came too late to change anything.
 - The contact form depends on the visitor having a mail app, and very long Cyrillic messages can be too long for some mail apps.
 - Without JavaScript the page shows only short English labels.
 

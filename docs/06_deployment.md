@@ -16,7 +16,7 @@ No paid hosting or domain is used.
 3. `privacy.html` failed once with a curl transfer error; the second attempt worked. All 10 files were then listed in `htdocs/`.
 4. Deleted the host's default `index2.html`.
 5. Checked the site in a headless browser (below). Plain `curl` against the site gets an empty reply because of the host's bot protection, so every check uses a real browser engine.
-6. Next: `git tag v1.0 && git push origin v1.0`, then the SHA from `git rev-parse v1.0` goes into the form.
+6. On 2026-12-05: `git tag v1.0 && git push origin v1.0`; the SHA from `git rev-parse v1.0` goes into the form.
 
 ## Public URL
 
@@ -24,7 +24,7 @@ https://rauan-assetov-kbtu.xo.je/
 
 ## Release tag
 
-`v1.0` is created after the final review of the evidence. Not tagged yet on 2026-12-01.
+`v1.0` was created on 2026-12-05 after the classmate test and the final review of the evidence.
 
 ## Launch date
 
